@@ -1,5 +1,581 @@
 [
     {
+        "titulo": "Guarda Municipal prende homem por tráfico e apreende 299 porções de crack em Americana",
+        "link": "https://hjnews.com.br/guarda-municipal-prende-trafico-crack-americana/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "hjnews",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
+        "timestamp": 1797330550,
+        "data": "15/12/2026 10:29"
+    },
+    {
+        "titulo": "Consumidor deve gastar R$ 267 por presente de Natal",
+        "link": "https://novomomento.com.br/consumidor-gastar-267-presente-de-natal/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797330154,
+        "data": "15/12/2026 10:22"
+    },
+    {
+        "titulo": "Neoenergia Elektro amplia equipes para atender ocorrências após temporal em Limeira",
+        "link": "https://rapidonoar.com.br/neoenergia-elektro-amplia-equipes-para-atender-ocorrencias-apos-temporal-em-limeira/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/queda-de-arvore-e-energia-eletrica-2-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797329287,
+        "data": "15/12/2026 10:08"
+    },
+    {
+        "titulo": "Homem é preso após agredir companheira na frente da filha de 5 anos no Centro de Americana",
+        "link": "https://www.americanapost.com.br/homem-e-preso-apos-agredir-companheira-na-frente-da-filha-de-5-anos-no-centro-de-americana/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "americana post",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana-post.png",
+        "timestamp": 1797328092,
+        "data": "15/12/2026 09:48"
+    },
+    {
+        "titulo": "Adolescente de 17 anos é apreendido após matar jovem com golpe de faca em Leme",
+        "link": "https://rapidonoar.com.br/adolescente-de-17-anos-e-apreendido-apos-matar-jovem-com-golpe-de-faca-em-leme/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/homicidio-leme-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797327415,
+        "data": "15/12/2026 09:36"
+    },
+    {
+        "titulo": "Contestações de Pix mais que dobram em 2026 e somam 31,7 milhões",
+        "link": "https://novomomento.com.br/contestacoes-de-pix-dobram2026-somam-31-milhoes/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/infraestrutura-scaled.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797327235,
+        "data": "15/12/2026 09:33"
+    },
+    {
+        "titulo": "Na frente da filha de 5 anos: bateu na namorada no centro de Americana",
+        "link": "https://novomomento.com.br/na-frente-filha-5-bateu-namora-centro-americana/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797326070,
+        "data": "15/12/2026 09:14"
+    },
+    {
+        "titulo": "Biênio 2027-2028: câmara elege Mesa Diretora e comissões",
+        "link": "https://novomomento.com.br/bienio-2027-camara-elege-diretora-comissoes/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797325603,
+        "data": "15/12/2026 09:06"
+    },
+    {
+        "titulo": "Renan pede unidade da Fundação Casa em Americana",
+        "link": "https://novomomento.com.br/renan-pede-unidade-d-fundacao-casa-em-americana/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797325291,
+        "data": "15/12/2026 09:01"
+    },
+    {
+        "titulo": "Morre aos 22 anos Mayron Lucas, prata sul-americana no decatlo sub-23 - Tribuna do Sertão",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0c0RE5IMG5mMld4RnJ5ejhmMGhTODVxcUpabVZUa05LZmJISWdIYlFobmc3NDZlSlVGTE1BMkJ4VTJha1pHc0cydnA3dXBhVkJBRmNLX3FFWHl0VDFYdFpPdjJTcWw5U0xRdmpTUUhjUUIwd1VNSWgzTzFTN0pWWWZvVFBZdXNMOVpVbmsxNmxfRUtFS2dZQ2dDSlFpV1NoVEJ6M3RwaFJpRzhmc3lIaUpPSTBaWEhycGRUMGRFd3RVbk5MajNOSWs2OA?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797325080,
+        "data": "15/12/2026 08:58"
+    },
+    {
+        "titulo": "Americana: 3 Escolas recebem prêmio excelência e R$ 50 mil cada",
+        "link": "https://novomomento.com.br/americana-3-escolas-premio-excelencia-r50-mil/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797323440,
+        "data": "15/12/2026 08:30"
+    },
+    {
+        "titulo": "Americana: 3 Escolas recebem prêmio excelência e R$ 50 mil cada - Novo Momento",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lcDVqT1N0dHhvQ2E2bEs1dkp3OGw0dlFYM01ZRWlvSUpWa0sxcW1UVW00SjUyZ2dmblAyV2tvOVhWUTh5dGVmclFyUHVaTHhSdE0tOHJOUXFOWVRhei12ZEVFZkdyX0JPelc4VmhDUU5JVHpfTGdrbXFQOF93UQ?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797323440,
+        "data": "15/12/2026 08:30"
+    },
+    {
+        "titulo": "UPA Dona Rosa realiza treinamento sobre medicamento",
+        "link": "https://novomomento.com.br/upa-dona-rosa-realiza-treinamento-medicamento/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797321990,
+        "data": "15/12/2026 08:06"
+    },
+    {
+        "titulo": "Pedestre morre após ser atropelado por caminhão na Rodovia Anhanguera em Limeira",
+        "link": "https://rapidonoar.com.br/pedestre-morre-apos-ser-atropelado-por-caminhao-na-rodovia-anhanguera-em-limeira/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/atropelamento-fatal-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797321698,
+        "data": "15/12/2026 08:01"
+    },
+    {
+        "titulo": "Inter de Limeira contrata o experiente goleiro João Carlos",
+        "link": "https://rapidonoar.com.br/inter-de-limeira-contrata-o-experiente-goleiro-joao-carlos/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/joao-carlos-1-1024x746.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797321327,
+        "data": "15/12/2026 07:55"
+    },
+    {
+        "titulo": "Natal Cultural de Nova Odessa tem nova programação, veja",
+        "link": "https://novomomento.com.br/natal-cultural-nova-odessa-nova-programacao-vej/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797321008,
+        "data": "15/12/2026 07:50"
+    },
+    {
+        "titulo": "Volante limeirense conquista dois títulos na Bolívia em 30 dias",
+        "link": "https://rapidonoar.com.br/volante-limeirense-conquista-dois-titulos-na-bolivia-em-30-dias/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/ramon-carvalho-5-768x1024.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797319855,
+        "data": "15/12/2026 07:30"
+    },
+    {
+        "titulo": "Independente contrata meia que estava no futebol carioca",
+        "link": "https://rapidonoar.com.br/independente-contrata-meia-que-estava-no-futebol-carioca/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/marcelinho-5-961x1024.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797319294,
+        "data": "15/12/2026 07:21"
+    },
+    {
+        "titulo": "Piovezan e Patrícia SB no Município Verde Azul",
+        "link": "https://novomomento.com.br/piovezan-e-patricia-sb-no-municipio-verde-azul/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797318906,
+        "data": "15/12/2026 07:15"
+    },
+    {
+        "titulo": "Fabiano Cortez Zanardo é o novo presidente do Nosso Clube",
+        "link": "https://rapidonoar.com.br/fabiano-cortez-zanardo-e-o-novo-presidente-do-nosso-clube/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/fabiano-3-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797318658,
+        "data": "15/12/2026 07:10"
+    },
+    {
+        "titulo": "Ex-Inter de Limeira, Júnior Rocha acerta com time da Coreia do Sul",
+        "link": "https://rapidonoar.com.br/ex-inter-de-limeira-junior-rocha-acerta-com-time-da-coreia-do-sul/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/coreia-do-sul-737x1024.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797318162,
+        "data": "15/12/2026 07:02"
+    },
+    {
+        "titulo": "Projeto verão: 57% não cumpriram metas de exercícios em 2026",
+        "link": "https://novomomento.com.br/projeto-verao-57-nao-cumpre-meta-exercicio2026/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797316399,
+        "data": "15/12/2026 06:33"
+    },
+    {
+        "titulo": "Defesa Civil alerta para chuvas fortes em grande parte do estado de SP - CNN Brasil",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNktVNWhraWlJMmZPNUpVNmE5dE5VY0UyXzJTa1laUDhjaWFpX2Y1Z0dOLW5kNTdubVZmajdCbk5uSG9jSHN3bUxCb3FBckxaNVBhYTVTQWltWFJ3a3hmcFJBblhQMjNZaGhMQ1JDVTNibVlxUHpnYnFGeWZOcFU2WEw4TElQRnpRRk96dEFMYWpyMDc3SnEtSk1sM0pRbERMSlBFd3dMUzNYQ3RLdDhGWHZ2eHI1WC1FVl9zVA?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797313737,
+        "data": "15/12/2026 05:48"
+    },
+    {
+        "titulo": "Previsão do tempo em Americana (SP) hoje: veja como fica o clima nesta terça-feira - Terra",
+        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRzdYNEtuOEx0bExjQ3dHeFlXcGZkblZ4bHYzNnpMZzJkcUJFeEEtY2dTbW1CcUh5cnVlbkpLTTNHSXM4Q3MtbzJpQzNHSnlwV3JvdDNIZVFZUFN1VENIQVFwZ2RKeHFrSkxRenVfNVIzVkFEYzhEMmFIejdpQzdwVTJQd2t3MDFnM1pjWEdyVHhudjBiZ3BURHRHNjdZWDkwV2pjRVZCRFZXdGQ4SjBzY1VVMFNzU2FFWmVNTUp0V1lfMUpUbFFhdVQycjg3REYyd2V6RFRCQkJCUzJuZXRJVFczV2Z4M3B0aWhOeEVCNXBBSmM2Z0dMa0phN1c4TjNNNkkyNmlVSjU?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797309060,
+        "data": "15/12/2026 04:31"
+    },
+    {
+        "titulo": "Quase 200 americanos ajudaram a formar a vila que hoje é a 5ª cidade mais desenvolvida do Brasil, a 38 km de Campinas - Revista Oeste",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWkduMmI3cXBlejBtcklFWHB2a2NfdXR2cUI3S1ZFT1d0MVpJeW5pajhNUVRXeG9oSV9PYlRGNXlsNGJwN3lJN1FxMnpDUk4zQXlyajZibzRBcGZMcllIZ0lEZFBhZzNQbVpkMWlmNmVHaFpXaDd0VHNZWUl5bUdWWDJVcF9LN3FGQzQ5RzJuSEdiQ0g1VWtiQjA0b2hvbnBRbFpHUE9hRFZIZFBCd2NtdzNBUnNZUnFhV0Q4MmlPekZtYTV3UmV5V1JZLVRSNEpTX2JrWkMyY3o5T3U4bzRWUGpfaUNoTUVOVXNoRW5zRk9VU0VjeDNZ?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797300619,
+        "data": "15/12/2026 02:10"
+    },
+    {
+        "titulo": "Ricardo Victoreti assume interinamente a Secretaria de Turismo e Eventos de Limeira",
+        "link": "https://noticiadelimeira.com.br/2026/12/15/ricardo-victoreti-assume-interinamente-a-secretaria-de-turismo-e-eventos-de-limeira/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "noticiadelimeira",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo.svg",
+        "timestamp": 1797296796,
+        "data": "15/12/2026 01:06"
+    },
+    {
+        "titulo": "Limeira registra 110 mm de chuva em menos de seis horas, e gabinete de crise municipal segue mobilizado",
+        "link": "https://noticiadelimeira.com.br/2026/12/15/limeira-registra-110-mm-de-chuva-em-menos-de-seis-horas-e-gabinete-de-crise-municipal-segue-mobilizado/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "noticiadelimeira",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo.svg",
+        "timestamp": 1797296649,
+        "data": "15/12/2026 01:04"
+    },
+    {
+        "titulo": "Motorista perde controle e bate perua em semáforo em Americana; condutor é levado à delegacia",
+        "link": "https://hjnews.com.br/motorista-bate-perua-semaforo-americana/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "hjnews",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
+        "timestamp": 1797295201,
+        "data": "15/12/2026 00:40"
+    },
+    {
+        "titulo": "Americana recebe gestores em encontro regional - www.correiodamanha.com.br",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdUM5YW5pUG1UNDg3RjdJMnhFN00zRVVBSTcxZmR3QjR2clUySGFIWDZRX05xTndBUERPdkRhZ25kQ2dSb0g5NlhoR25OX2R3aGtlSllaNTZCQTNZRDRGNVg1LWNnU1dZcmlJVTVzNXpkT0dWUVdTa2syZTFQTWgzRzlyT0pBUVJka3pFVnVXMUJVZkpMMTJmT3FrVDlORGJ3ZWs0MjN1eFJYd2NpRUp1WV9HcEZtRE9MNTh1dzEwZ051MC1kckpPNERiejlySzdMdmtSc3ZNOUhSemFfTXZnQQ?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797292980,
+        "data": "15/12/2026 00:03"
+    },
+    {
+        "titulo": "Rotatória do Tigrinho fica alagada e é interditada no Anel Viário de Limeira",
+        "link": "https://rapidonoar.com.br/rotatoria-do-tigrinho-fica-alagada-e-e-interditada-no-anel-viario-de-limeira/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/alagamento-limeira-2-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797289236,
+        "data": "14/12/2026 23:00"
+    },
+    {
+        "titulo": "Chuva deixa bairros sem energia e interdita estrada em Limeira e Artur Nogueira na noite desta segunda-feira",
+        "link": "https://rapidonoar.com.br/chuva-deixa-bairros-sem-energia-e-interdita-estrada-em-limeira-e-artur-nogueira-na-noite-desta-segunda-feira/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/upa-abilio-predo-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797288166,
+        "data": "14/12/2026 22:42"
+    },
+    {
+        "titulo": "Sequoia fecha acordo tributário com PGE/SP e reduz passivo em R$ 5,3 milhões - UOL Economia",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNczdpNnNqUU9aVEZ3bGNPMVVzUXc0V21va09EYnZJQ29oSTd2QThHMjlIbV9waUFlMzZsdTI1TTRpZmhYanp6VjFmVDdTNmdueV82c1NuYmpJQjhnNkFVdWNRRExPUDMxLWxrQUt3ZTBOa0ZIczktaXRHYkJKZGV5cFpidmlDNmtMcXJJNWg0bVRWWXJrMEZGRmd1clBRNFk4cGg1ekcwcTBrcGxjRlZkTjJmQzZnVVVLVFRJOGliUmlQR2tfN2tEWk5YM1Y2Tzg?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797284283,
+        "data": "14/12/2026 21:38"
+    },
+    {
+        "titulo": "Brasil apresenta projetos de integração logística sul-americana - Agência iNFRA",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS1B1TEZnemlUcHlEdWtjN3dwSjNXTTRVOFJaLWMtRG9iUVNnOHI4RUpVdkJ5akhpbWI2eXVqZWYtMmtIR0xreEM1amFKUjRSc2kwaVlHR19tMUozNWxDSzFLbC1zTzF3c00yNDJFXzUtX1Q0dGtRSmp1NHQ2bmpYUmpuMEJybHZFcmg5bDE3VnFiaTU2OFV6dURn?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797282585,
+        "data": "14/12/2026 21:09"
+    },
+    {
+        "titulo": "Corinthians sobe sete posições no ranking da Conmebol e será cabeça de chave na Sul-Americana - LANCE!",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb0Q0RHZjMEtzVzI5R3pmRGxlRVZRclFzdS1xd0xQSks2X1I1emFkNWxNSEkyR01MWG9wWVg3QmJBdkdrYXQ5RVpObU0zTmhIWDh0cGlUd0lLTUlsNlZBempRMXE1RnFIai16LW1NTlNMTkNuRm9FOFJ3V3lyT0tCYkdKemdKMnVPYzBfRFBTNkNoYXY0ZWlQcmtkRjFTVVM1azNBSmtHbVVETGh4UlhhMzFsMm1RYnQ0RlctM0pyU2JVVmZlQWtlSl94NDgyX0I2?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797273625,
+        "data": "14/12/2026 18:40"
+    },
+    {
+        "titulo": "Dólar sobe a R$ 5,77 com fortalecimento global da moeda americana - Canal Rural",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVDZtQ0RoYW5NN1FwZTYxZVZKb3N4NWVLSW02Zld3MFJfR3MteFFyRjZ0enZqcjhzTDhyVld5SGdid3pBcWNGVndiYjFtUkhxNGRQRjRBU0VhMDM3MHhUa09URUZGNFh0Tlpka3FBcnpEVC1ZaGczb0JaU1F4QjNvcXpkbjlqSk40ZDEwUlR6bzFXZGkzd2hIU0VqMl9JNlpaR1l1WkRR?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797273425,
+        "data": "14/12/2026 18:37"
+    },
+    {
+        "titulo": "No G20, Lula defende mulher latino-americana para a chefia da ONU - Diário de São Paulo",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkV5djd5TndTSXU4ZThLWnFET3I1eUF1VFJmWmNrOUdtNmpQRVhhT3pCNXJuRG16cU9SMTdZWTYwX0ZPQk9iaWtSbUQyZlFCbFE1WVI1b2RuOUl1Q1ZYXy12ekRodUl5ZTBnel9jeUJLdTYxdVM4R0RhUmlkV1A5OGkwdzlOV0ZfYk81VzFPd1c5QzJHNktueDIzZFNCS21jZWhsVW1TdGlXYlZa0gGyAUFVX3lxTE1nNi1sMUxWbC1RU0lYdFV6eWVIMlh2aTJpcGVKaEMzNkpNYmRrT2ZVZmYwLWI0bU1aaTdKd0k4R0t0bUZZVUtKZlRjVFpxaUtEM0M3eGtSX1BydmV3UGtvcVFGcUVmcFhETERaSzJ2Z3FBWHJHV1pBTUF5UGJuMGRTOUc3OXJWeFQxZUtwamJoZEU1dl9KSEs0N0tqaFdneGV0aEE3R20wN2M4Y0xNd0V6S3c?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797272483,
+        "data": "14/12/2026 18:21"
+    },
+    {
+        "titulo": "Quadrilha suspeita de 'sequestrar' empresas criou rede de negócios fraudulentos para movimentar dinheiro, diz polícia - G1",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUkRBSnJ3SXRmejhDTlE5Y3ZUeXl0Zkt0elNrSTI4SU5jbXFDS1ducXhPLU5wVk84ejA5QlctaXp3WVpRc05lbFFheDJ2Sk9RcFpDaVpqZW9INC0yamo2ZUdGV29xdktaSjNTUXNnM1hvRGZ1c1FOd1JZTEtGSkgtQVRPc3hMZkFRTVNzYVJDdXVlV3pGZ0NkMFhUaW5neUZUOXZpTXplREtaZVhKNkptdElHUXlubHhrZVpjZjZkTHc3Y1JWYlNTZ1NRYS1WRnpjY2dwVXF5SmVsYk9GOGNSUGlKWHN2TG10MWpXWktxN0hxdTdkNHE1NEl1Q2NzbUhlaDAzVzdPdG5xRlnSAZoCQVVfeXFMTkRuRlNVb2dWUGRBQzRSeHpCQzNZNkdNUW9xaUx0Wk80cTRxNE03c2VPZ0NhcUhCX01vZlVHWlBWMGFyZWJ2UkNmU052TmItaGVuUFhBTHhjcnJMb0xWNGhyLUt3NjlVeGZsZEZmeG52aWU1dDJHWkFBNEhfZ2IySUtIcF9aajg1aVNaakNyMUZNSDJKQXhGRTBqUnJncDBraFdtMjRNTnZ0dmRQZXJCSjA5OU1mdTh0bWk2Rk9iTk5LOXNfc1F1UFJvcDdtUHBQY25uTkdjZDU4UFNKWWpQNTdkM0hQMmo2cEFJZ1AybVFJdEh3dG1MRjQycUNfX19jdDBlY0owYlMxT1NnU29zVVhrWlBsWlQ4ek5B?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797271836,
+        "data": "14/12/2026 18:10"
+    },
+    {
+        "titulo": "Elencos quinzistas seguem preparações visando os primeiros desafios da temporada 2027",
+        "link": "https://difusorapiracicaba.com.br/elencos-quinzistas-seguem-preparacoes-visando-os-primeiros-desafios-da-temporada-2027/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797271200,
+        "data": "14/12/2026 18:00"
+    },
+    {
+        "titulo": "Campeão na vida, campeão no jogo: Patrick ergue a taça do Amador de Americana em meio ao tratamento contra o câncer",
+        "link": "https://www.americanapost.com.br/campeao-na-vida-campeao-no-jogo-patrick-ergue-a-taca-do-amador-de-americana-em-meio-ao-tratamento-contra-o-cancer/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
+        "portal": "americana post",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana-post.png",
+        "timestamp": 1797271085,
+        "data": "14/12/2026 17:58"
+    },
+    {
+        "titulo": "Soul Asylum em SP: data, local e preços - 89 A Rádio Rock",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sbzV6eFhYMWJSVExySGZsY2U3amFEYlhTSXZNb0FoZUNFQTc0cGc0VUFfY2xLWW9Ma2I4MV9wbDBUWWJOSk9QVFZKWGhCU3FBWWZ4TXJVcVU2eE1lU0V3NmhvOVFkcV9UeWNNY241RFhHX3Q2ZVFQejd2NVQ?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797270900,
+        "data": "14/12/2026 17:55"
+    },
+    {
+        "titulo": "Região da Rua do Porto e avenida Jaime Pereira recebem serviços de limpeza após alagamentos",
+        "link": "https://difusorapiracicaba.com.br/regiao-da-rua-do-porto-e-avenida-jaime-pereira-recebem-servicos-de-limpeza-apos-alagamentos/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797269400,
+        "data": "14/12/2026 17:30"
+    },
+    {
+        "titulo": "Prefeitura premia vencedores do concurso de fotografias “Apaixonados por Árvores”",
+        "link": "https://www.americanapost.com.br/prefeitura-premia-vencedores-do-concurso-de-fotografias-apaixonados-por-arvores/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "americana post",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana-post.png",
+        "timestamp": 1797269289,
+        "data": "14/12/2026 17:28"
+    },
+    {
+        "titulo": "Prefeitura de Santa Bárbara inicia entrega de roupas às vítimas das fortes chuvas",
+        "link": "https://hjnews.com.br/prefeitura-de-santa-barbara-inicia-entrega-de-roupas-as-vitimas-das-fortes-chuvas/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "hjnews",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
+        "timestamp": 1797268029,
+        "data": "14/12/2026 17:07"
+    },
+    {
+        "titulo": "Câmara vota novo Código de Posturas e conclui análise da reforma da Previdência",
+        "link": "https://difusorapiracicaba.com.br/camara-vota-novo-codigo-de-posturas-e-conclui-analise-da-reforma-da-previdencia/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797267600,
+        "data": "14/12/2026 17:00"
+    },
+    {
+        "titulo": "Conmebol atualiza ranking e indica cabeças de chave da Libertadores e da Sul-Americana - ge",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN2MtUGNmbnNhb19PQ1d1RGpMUDkxR3VtVFg0dnRCMnVFUGJoT2xiVTA0SEhyVTZwdW5iVWx1ZVdJbk5lWlQxaXRTamNWX2diWXJ0LVBmWERRT2JHVmNtMTRmdV82TlZHR3gzU2d1MGxtYTUxZmY2Z0dkZHNpeGpOcUhwaERjbTBHQVpPRUF2bTI5dXdsMmswYmpMZVFiTF9TY0d6Sk5LZGltdFFRemYxX2VlbDQ5QU9kMmphZTZDWXF4aDBFZGZiSHJpb3FJY0nSAd4BQVVfeXFMUGx0VjBCMTFTUnhPYW41QTRpbHExUHAxM09hTkNlRHROZVpoUVh5bl9sbk1LYjJvWlRDejJZSHFWMW0xanBNT2lHekU0ZDRLc0VWZkxIazhCQV9PdEpubEQwX2NqaTFiSUktYVptSDludi1TTi1Ray1ieHBDOS1fRnJjWlRSRmRjT0tUcHNTbU56WVlMZUlOalNGVUNOdWllWWFLbklBWGlNRXZ0ZVZpQWdDcjlZc0lwamdaaXBvX1ZzblJhY2JMdVR5Q3E2RmhEbkRxTDhmNWNiRHNnSFhB?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797266914,
+        "data": "14/12/2026 16:48"
+    },
+    {
+        "titulo": "Natal Pela Paz: Chicago Jazz Band se apresenta nesta segunda na Praça Toledo Barros",
+        "link": "https://noticiadelimeira.com.br/2026/12/14/natal-pela-paz-chicago-jazz-band-se-apresenta-nesta-segunda-na-praca-toledo-barros/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/infraestrutura-scaled.jpg",
+        "portal": "noticiadelimeira",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo.svg",
+        "timestamp": 1797266775,
+        "data": "14/12/2026 16:46"
+    },
+    {
+        "titulo": "Escola de Música abre 111 vagas para cursos de formação gratuitos - O Liberal",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXl2dUdQb3BZVmF5UjBSLU0wMXNtN0Vxc3NHdlR3THNuS21GcEhBcmw1bnhHa1RvSUpJX3paVS1OenNHQzVxUEFFUnRMcGF1dWdsZEM4ZkQ4aHVqMUo4MlV3MndmR3NIbUI3cUJTNWNrZlQ3UGhDYVJnb3dFT0t1VXRzLWxfTUVFNWs1ZE4yOHFQc1kyZUNycXI0NXU4SmUwWTBfbDc4aGZ4QUtEbjVybl9wVUM?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797266040,
+        "data": "14/12/2026 16:34"
+    },
+    {
+        "titulo": "Prefeito Rafael Piovezan e diretora do DAE recebem certificação do Município VerdeAzul com pontuação histórica para Santa Bárbara",
+        "link": "https://hjnews.com.br/prefeito-rafael-piovezan-e-diretora-do-dae-recebem-certificacao-do-municipio-verdeazul-com-pontuacao-historica-para-santa-barbara/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "hjnews",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
+        "timestamp": 1797265979,
+        "data": "14/12/2026 16:32"
+    },
+    {
+        "titulo": "Prefeito Chico entrega Prêmio Excelência Educacional de alfabetização a três escolas",
+        "link": "https://hjnews.com.br/prefeito-chico-entrega-premio-excelencia-educacional-de-alfabetizacao-a-tres-escolas/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "hjnews",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
+        "timestamp": 1797265825,
+        "data": "14/12/2026 16:30"
+    },
+    {
+        "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+        "link": "https://difusorapiracicaba.com.br/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797265800,
+        "data": "14/12/2026 16:30"
+    },
+    {
+        "titulo": "Prefeitura leva testes rápidos de ISTs ao Limeira Shopping",
+        "link": "https://hjnews.com.br/prefeitura-leva-testes-rapidos-de-ists-ao-limeira-shopping/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "hjnews",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
+        "timestamp": 1797264915,
+        "data": "14/12/2026 16:15"
+    },
+    {
+        "titulo": "Prefeitura prorroga Refis 2026 até 23 de dezembro",
+        "link": "https://hjnews.com.br/prefeitura-prorroga-refis-2026-ate-23-de-dezembro/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "hjnews",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
+        "timestamp": 1797264524,
+        "data": "14/12/2026 16:08"
+    },
+    {
+        "titulo": "Fundo Social de Americana entrega doações a famílias afetadas pelas enchentes",
+        "link": "https://hjnews.com.br/fundo-social-de-americana-entrega-doacoes-a-familias-afetadas-pelas-enchentes/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "hjnews",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
+        "timestamp": 1797264207,
+        "data": "14/12/2026 16:03"
+    },
+    {
+        "titulo": "Piracicaba disputa final estadual dos Jogos Regionais do Idoso",
+        "link": "https://difusorapiracicaba.com.br/piracicaba-disputa-final-estadual-dos-jogos-regionais-do-idoso/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797264000,
+        "data": "14/12/2026 16:00"
+    },
+    {
+        "titulo": "Morre aos 94 anos o cacique Raoni, símbolo da luta dos povos indígenas",
+        "link": "https://portaldeamericana.com/morre-aos-94-anos-o-cacique-raoni-simbolo-da-luta-dos-povos-indigenas/",
+        "imagem": "https://wsrv.nl/?url=i0.wp.com/portaldeamericana.com/wp-content/uploads/2026/12/rbr7595.webp?resize=150%2C150&quality=82&strip=all&ssl=1&w=400&h=200&fit=cover&output=jpg",
+        "portal": "portal de americana",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo.avif",
+        "timestamp": 1797263059,
+        "data": "14/12/2026 15:44"
+    },
+    {
+        "titulo": "Piracicaba conquista três medalhas na final do Jomi",
+        "link": "https://difusorapiracicaba.com.br/piracicaba-conquista-tres-medalhas-na-final-do-jomi/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797262200,
+        "data": "14/12/2026 15:30"
+    },
+    {
+        "titulo": "Acordo regional cria rede latino-americana de ciência aberta - Jornal de Brasília",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbndEamF4Q1FocVdKMHo0V2REMDNCVTc1VmVhNGpYRGY2NGlvMWNERWJvNHJiaXFaLUZsNG1QZHk1emh3UHR3UmJ5a2Frb05SUy1sajlOWmZtMTNFc3FpMnRPOU5rMWpJelNDRTJyemdXLVhSRnpvRWpKdWVhc01xU2hhOXNMV092NkZBTEd5cFA2OEhTVUlGekNlZ09Edk0wNGRyLUV2VmJ4aVFVMTBwQ0R6QkdTbjBfMlU1OWtHMW4yZw?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797260811,
+        "data": "14/12/2026 15:06"
+    },
+    {
+        "titulo": "Prefeitura trabalha na recuperação de estradas rurais e libera trechos e pontes após ocorrências causadas pelas chuvas",
+        "link": "https://difusorapiracicaba.com.br/prefeitura-trabalha-na-recuperacao-de-estradas-rurais-e-libera-trechos-e-pontes-apos-ocorrencias-causadas-pelas-chuvas/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797260400,
+        "data": "14/12/2026 15:00"
+    },
+    {
+        "titulo": "Clima gera renda - Região Hoje",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDdVS3ViY19FQko5eU01c3NPZkZUR2tVOS03cW84Mkw5d0lQQmJqQlR3OFZ6bDAxd0Y0endlWVhjOFEwVUpDZU5xSkxrX0pJM1pyVUJoYVoybE1OYUp4UDR4dlhFaG1JaG04ZVBqUjJybHEyZGpJTjQ4TnlRTXVxampBOHUzX3p5T1ZLSnE2MnpHMm1JcFJkYU5rWQ?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797259041,
+        "data": "14/12/2026 14:37"
+    },
+    {
+        "titulo": "Simaria revela que está há cinco anos sem beijar e detalha perfil de homem ideal",
+        "link": "https://difusorapiracicaba.com.br/simaria-revela-que-esta-ha-cinco-anos-sem-beijar-e-detalha-perfil-de-homem-ideal/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797258600,
+        "data": "14/12/2026 14:30"
+    },
+    {
+        "titulo": "Prefeitura propõe isenção da conta de água para moradores e comerciantes da Rua do Porto atingidos pela cheia",
+        "link": "https://difusorapiracicaba.com.br/prefeitura-propoe-isencao-da-conta-de-agua-para-moradores-e-comerciantes-da-rua-do-porto-atingidos-pela-cheia/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797256800,
+        "data": "14/12/2026 14:00"
+    },
+    {
+        "titulo": "Texfyt está com 4 vagas abertas em Santa Bárbara d’Oeste pelo VAGAS019",
+        "link": "https://vagas019.com.br/vagas-revisora-texfyt-santa-barbara-d-oeste-2026-12-14/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
+        "portal": "vagas019",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-vagas0192.webp",
+        "timestamp": 1797256590,
+        "data": "14/12/2026 13:56"
+    },
+    {
+        "titulo": "Parada de Natal de Bertioga leva música e encanto à Avenida Tomé de Souza neste sábado (19) - Prefeitura de Bertioga",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSXg0cTNwWkMwbkVTU3czX0psajZNRG1VUE9tTHZFdnk1YWxtWUZWcnZ5SExUeGFmVzBUY1NqajdfZFpCcVNHN1RCZ1ZMZTQ?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797256192,
+        "data": "14/12/2026 13:49"
+    },
+    {
+        "titulo": "Estudantes da Fatep apresentam propostas para prevenir desastres em Piracicaba",
+        "link": "https://difusorapiracicaba.com.br/estudantes-da-fatep-apresentam-propostas-para-prevenir-desastres-em-piracicaba/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "difusorapiracicaba",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
+        "timestamp": 1797255000,
+        "data": "14/12/2026 13:30"
+    },
+    {
         "titulo": "Secretaria de Saúde de Sumaré mantém serviços essenciais durante o recesso de fim de ano",
         "link": "https://hjnews.com.br/secretaria-de-saude-de-sumare-mantem-servicos-essenciais-durante-o-recesso-de-fim-de-ano/",
         "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
@@ -72,6 +648,15 @@
         "data": "14/12/2026 12:53"
     },
     {
+        "titulo": "Operação contra sequestro de empresas prende suspeitos na região de Campinas - Band",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOazJ0UndvWms1RTZ1ZmdrSjdrRUFHZ3hvN05POVprVm4yTzdyX05JMXNibUI1NFBNaDJPX0lsVzIzS2l6SUk1WEltZTRKbWVOQTFmYmlZb0JGQ1Bqc3EyN056M0xhRTlEdmpkZXNfTDFibUhWZkZCemJ6cW8zb3VQbkhMWGh5ZmliWm81bkhyWVJROEJlWW96S0M3NGk5YXljRlBnSjl1Z01XWjB3aGpRdy13?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797252434,
+        "data": "14/12/2026 12:47"
+    },
+    {
         "titulo": "‘Sequestro de empresas’: Operação da Polícia Civil e Gaeco prende um suspeito em Santa Bárbara e três em Americana - SB Notícias",
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUl8wdDV1VzZBdzcwa3N1OHhsVzZwSGhVdEYtRTR0Vi1YUTlfQmpMeTBwaFZkSi04OFoybjhsNFdmZFFMNm9Ubkp2ak02UXNEcWstNi1TRnN2VzltRlZpZ3dPcFpYQkpPVFc2eldjeVhBYUtvdjREc281SFQtV3o4RFZ1SWhRZXJwMzJxNHBicUF2a0VWd3VrVGlMRzZtd2QtVTY0cTNaaE8yR1djcjRpNEhpLURwekJyVnk5SVBSWkxySHNKNTVaRmNUeTlFamN4aDU1UDUtRERQWEVyano3VkY0cTU2NU0?oc=5",
         "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
@@ -79,6 +664,24 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
         "timestamp": 1797252300,
         "data": "14/12/2026 12:45"
+    },
+    {
+        "titulo": "‘Sequestro de empresas’: Operação da Polícia Civil e Gaeco prende um suspeito em Santa Bárbara e três em Americana - SB Notícias",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOEpVVG12T1BZOE54LXBWbnhFdzJsUEZ3eWNYMll5bERtbzljbTRLSVpad1p5OG14VWUxVUtPZDFxYnRHVTdwdXZsQzJheVAxSzlReENubGZIc0RzZ2J6dy10OXVnRGJPNEV2djVtaEthNE9pblpvUTktWFRVaFRyZHRacnRTZDY3TDZ2ejhSR0NzamNIeVFITlFtdjR0QVhzTzI1T1E4MUxzTkxyeVA5M2EwLTdIckpEd2tTN1JFSXJ4LVh2SE94RWdHYlNmTlk4d2ZZNkoyQzlnb2RkR2RPeEhsel9kb2UxOU5xSzhGa2w?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797252300,
+        "data": "14/12/2026 12:45"
+    },
+    {
+        "titulo": "Ventos de 60 km/h e granizo: Campinas e mais 4 cidades entram em alerta amarelo de tempestade, diz Inmet - O Tempo",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbUg1dUszVlotREIyaTN5c0hMQlJUUVp5NE8zZy1xWWVUbk95WXljaTlVdWVjaVBiUXNyOVJFY2FuckhLTmJpZy1HdWdldHhSQTNoOU8xTG5IYXV1NGJmVDJ3UmtQSzlkVXVxSmlrM3BNS3lwV250LVozTktFME53cThqRFNwUFJPNXQ3ZUduSXFnNmpTcHFXZnRyckRIMG9SUXZHRlNEc0MwVW1xQTBva2MzZWZfNkFyelZod253WS01UEh0M1NaYUR5aHYwSnNoeXl6VzcyUkl0T3pFLVE?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797251913,
+        "data": "14/12/2026 12:38"
     },
     {
         "titulo": "Operação mira quadrilha suspeita de tomar empresas com papéis falsos e movimentar mais de R$ 20 milhões em SP - G1",
@@ -151,6 +754,15 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo.avif",
         "timestamp": 1797248723,
         "data": "14/12/2026 11:45"
+    },
+    {
+        "titulo": "Segurança é morto a tiros após cliente não concordar com valor cobrado - Band",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWQ5RnBya1ZYMW84NFkxSWFOYXpIQjFlYl8wQkVhalpVMkpqVlNxMXlfZHZYLWZtOU9oSW9EQUNnbHRacjhFUTFHZk51QWpJdzhScDVITzBaczRVTjhrbHpzSzQwajNBbTBneUoxV3ZYcnNMNE81emZWUzFhaG1vVERoVTByQThSeGNXMTl0amhkNVZGQlVTUks4SlVCelAwWnhldEp2LUNLZw?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/infraestrutura-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797247939,
+        "data": "14/12/2026 11:32"
     },
     {
         "titulo": "Comércio entre Brasil e África movimenta US$ 16,5 bilhões em exportações em 12 meses e amplia oportunidades para empresas brasileiras",
@@ -286,6 +898,15 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana-post.png",
         "timestamp": 1797243296,
         "data": "14/12/2026 10:14"
+    },
+    {
+        "titulo": "VÍDEO: homem é preso após roubar conveniência de posto de combustíveis - Band",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVExiMlFNbWRmOFIxTGJEWkpSVk52RUtWNktDY0tMaFBFOVM2OGJnclpKSDJxdVdKaUZmNjQ2UGEtbGFzdllHZjduUXV4WXFjVVVVa0hlSmQydlNmUWc1cUNjQ1ROMXZIVWxnZXBCaW1YTnJkYWZUcnRfY2cyUlVIVExqay1lUHlMRVpGLXBTWER2WXEtZWJOYXRmVWRadFFiWE9hc1NhZGU?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797243160,
+        "data": "14/12/2026 10:12"
     },
     {
         "titulo": "Mulher é presa após idosa de 81 anos relatar tentativa de derrubar geladeira sobre ela em Americana",
@@ -522,6 +1143,15 @@
         "data": "13/12/2026 22:03"
     },
     {
+        "titulo": "Naná vence Venus Williams e Alcaraz supera Guto em exibição em SP - aRede - aRede",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3JpOTh5VkJpaThIMzJOUmNmaFg3aUNGSnpzbE82dDl2V09PRVM1RndmbWZ0dzh6Q2kxTy1BZnR0T1E5UFgxUWxaWDBoTFBfUkdkSXRvRlpGNGVsRkFtM0FuSkk2a3lIQ1IzQ3dpNzc0RDBEZ1owMTFuaDJIY1FUbE15VDU2MUtFZDc0SWxVSWM3X0lHSTJ6TGp3TXBrY0U40gGoAUFVX3lxTE1mOHo0ajNtZVV2anVGNmo3aDlNaWhnR1l1UzJoX1gwaGhSaGFnOWZzSW5peGFBODdLNE9XYlBQcWVLTXNwUTNwZ2g0U0NrMUZRczVzdi1SNmNiN3VOTTZtNE4xc2M5bWU4U3RCRUc4TW5SRUFwdUY5WmF1LW1qbFlZMUx4aHRibWltVG5kQ05oa09yZFJjOENKQUlvQ2ZURDZlZi1MalFGMw?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797198515,
+        "data": "13/12/2026 21:48"
+    },
+    {
         "titulo": "Mariana Lourenço de Americana na final do The Voice Brasil",
         "link": "https://novomomento.com.br/mariana-lourenco-americana-final-the-voice-bras/",
         "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
@@ -709,6 +1339,15 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
         "timestamp": 1797159165,
         "data": "13/12/2026 10:52"
+    },
+    {
+        "titulo": "Mulher é morta a facadas pelo namorado no interior de SP - Comando Notícia",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWngwNDJYTW03Z0NHWGdBNVN1RUdqb3JWWjdOS2pPeWY0QUdwc0xrVHU1UDhqSUV2MEY4ZU5RVnliRFdPclNIZUlFYVMzblVKZ2VnVGdzWlVUVnBKMTdlbGRBc0NWTUJBd3BYa0M4d2ZLUEFXekQtS2VrSzExazFRNmQ0ZkphSVM4SW1zTS04NG8?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797158331,
+        "data": "13/12/2026 10:38"
     },
     {
         "titulo": "Aos 16 anos, Naná Silva supera Venus Williams em duelo de tênis em SP - Impactto News",
@@ -17359,644 +17998,5 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
         "timestamp": 1795443793,
         "data": "23/11/2026 14:23"
-    },
-    {
-        "titulo": "Gigantinho Futsal tem segunda rodada marcada por goleadas e segue nesta semana - Prefeitura de Americana",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UMGpUX0ZSSFFSZnNuOGdqaGotLXVOenY1dFBGRGUtMTBlSUVUWC1LRnU0SUNubnVKUXRiSkxKQThVN1dfT01oNk9fWjgyb3FtRmY1bFNUYzE4SG54RXpHc0lRTU1oNHpMdGZGMXRoOW1PZVREWmRUNlRn?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795443660,
-        "data": "23/11/2026 14:21"
-    },
-    {
-        "titulo": "Americana participa de exercício regional da Operação El Niño - Prefeitura de Americana",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11RGhwbUt2d2VOMFVzSkotM2pWZERXUHAzc2poZjFhb0J5MHpLWmo2VFhsT1Z4UFo0c1ozdmRJbXBtQkJZVkFSb252MHc0ZGhEZnZyMlJ1SUFnTFpIYkNJZjd4UVlHLWN1bUhnM1lTSGRZM0paZzJxYzBR?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795442820,
-        "data": "23/11/2026 14:07"
-    },
-    {
-        "titulo": "Amador Feminino de Americana chega à semifinal nesta quinta-feira - Prefeitura de Americana",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oZzVXX1Y1VDBSekZDX2syWEFIX1FvZUZEanJlQ084Z2pzdXRIQVptWE5UV0hKRk9vX1EwMkxTU0RSUmhoT2JmT2dLWXFRMC0wMHdhdTVIUUp6LVhWd1hwTmxiVjJpSS1naXhMTDBFcDZRd05CSGRyMHF3?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795442520,
-        "data": "23/11/2026 14:02"
-    },
-    {
-        "titulo": "Empresas de Piracicaba oferecem mais de 300 oportunidades de trabalho nesta segunda-feira (23)",
-        "link": "https://difusorapiracicaba.com.br/empresas-de-piracicaba-oferecem-mais-de-300-oportunidades-de-trabalho-nesta-segunda-feira-23/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
-        "portal": "difusorapiracicaba",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
-        "timestamp": 1795442400,
-        "data": "23/11/2026 14:00"
-    },
-    {
-        "titulo": "Defesa Civil e GCM de Piracicaba participam de curso de condução de embarcações da Marinha - Portal do Município de Piracicaba",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2RHZkRfTl9KcVk3U3U1ZGZvRGdtSlkwaDE0bVFyNzkxZGtxNFFKbF85MHNHLWlkUjBuV2xrcFpqc0pXRkNNRF9jdWNzRktJemMzOHdEa1dxZHEtZU5ZUTZvY3lhNUN3ZzdzU3BBbnZQNkluR01pZC1sN3IxVnUyOEJYS1N2eVZ5ekZjYWEyNjlJMkE2QzhTUmxqWGJvUFZEMnQ1U1dPR1J0Z0dWcjFKeEdHbVIwUzdPZlBSZGh4UTFyWXp6ekRCdQ?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795442199,
-        "data": "23/11/2026 13:56"
-    },
-    {
-        "titulo": "Botafogo x São Paulo: onde assistir, prováveis escalações e arbitragem pelo Brasileirão - Terra",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQS2wyQ2VxOVE1T1V4cUZmdEdmM1pSY3g5bzN2SkpwLW9VNGZCOXZRdE5pSVVfOEQ1V2lTR2VpMm9WRXNKUlVTTTRaUms2cmxZdFVXZmNYeWVuYl90N2NaR3B5RGxsZEZhOHc0YzhVbU95T3lWcFRuVjlRY3BKNmVnSFJlWTZKUk1paWR6OWZaalhQX20wZFA1ZVRZQmh1NHBYT1dBcTRUbXpxY2RIeUowT2tjeDVLdVVTLWhoQ3ljREJPSjllSE5lUXRnMVRjWExYWDdiV1o3VkxwdmRac29xb1A3dVhRdVJFY0QtTHRBTFFqbDJ4bllfbUdfaTdaOEVURVJxLXZB?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795441620,
-        "data": "23/11/2026 13:47"
-    },
-    {
-        "titulo": "Gigantão 2026 entra em fase decisiva com partidas da 1ª e 2ª divisões nesta semana - Prefeitura de Americana",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wcWJWQ0N5bUJKMmlORHpxcTRKdklQWGo1bEsydVpPY1U1ZGIxY0NRLWtfUnFJR1VQclVSSjlTOTdMc2N6UmcwdmY3N1RPTVlHeUV4RjBXSFNmVHRXUElXSmRTOEhpdG1QNVVldDE4d0FyRFpJNXdlRU1B?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795441380,
-        "data": "23/11/2026 13:43"
-    },
-    {
-        "titulo": "Prefeitura apoia evento que celebra 50 anos da Caterpillar em Piracicaba",
-        "link": "https://difusorapiracicaba.com.br/prefeitura-apoia-evento-que-celebra-50-anos-da-caterpillar-em-piracicaba/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "difusorapiracicaba",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
-        "timestamp": 1795440600,
-        "data": "23/11/2026 13:30"
-    },
-    {
-        "titulo": "Prefeitura de Iracemápolis retoma o Cata-Cacareco na quarta (25)",
-        "link": "https://rapidonoar.com.br/prefeitura-de-iracemapolis-retoma-o-cata-cacareco-na-quarta-25/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2024/07/catacacarecos-iracemapolis-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795440175,
-        "data": "23/11/2026 13:22"
-    },
-    {
-        "titulo": "Tradicional Presépio de Carioba será aberto à visitação em Americana no dia 5 de dezembro",
-        "link": "https://portaldeamericana.com/tradicional-presepio-de-carioba-sera-aberto-a-visitacao-em-americana-no-dia-5-de-dezembro/",
-        "imagem": "https://wsrv.nl/?url=i0.wp.com/portaldeamericana.com/wp-content/uploads/2026/11/img_9035.jpeg?resize=150%2C150&quality=82&strip=all&ssl=1&w=400&h=200&fit=cover&output=jpg",
-        "portal": "portal de americana",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo.avif",
-        "timestamp": 1795439865,
-        "data": "23/11/2026 13:17"
-    },
-    {
-        "titulo": "Rede de Combate ao Câncer de Santa Bárbara d’Oeste está entre as 50 Melhores ONGs Paulistas de 2026",
-        "link": "https://sb24horas.com.br/rede-de-combate-ao-cancer-de-santa-barbara-doeste-esta-entre-as-50-melhores-ongs-paulistas-de-2026/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795439700,
-        "data": "23/11/2026 13:15"
-    },
-    {
-        "titulo": "Campinas e mais 4 cidades em alerta amarelo de chuva de 50 mm; Inmet vê baixo risco de alagamento - O Tempo",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObFVzQzBMVWstOFhTbW5pZ2R6NTFobnd5RTF6WWx0c3dsZnFXcFJ4SDdKSkdERG9JWTRYLU5qLVhSeUdkNHBtTUxTekhULUhRalVESFRjc0hxZXc3Y0FDR0hoVUNZZENpWGJUU2hEaW1vSm1kbUtMc0N3WmhKU1NBQnFfQW1uRXlpcHRndkktdWQtZ2hSX0V2enVmUUZra01PZDFMWlQ1RFVwWUJEUWk4TFlYMlN1Tl9QR196cHB3QXE0bWR2clVIbi0xMy1wcm5PY2VsSnBn?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795439394,
-        "data": "23/11/2026 13:09"
-    },
-    {
-        "titulo": "Quase 13 mil inscritos deverão fazer prova para o concurso público de Limeira no domingo (29)",
-        "link": "https://rapidonoar.com.br/quase-13-mil-inscritos-deverao-fazer-prova-para-o-concurso-publico-de-limeira-no-domingo-29/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/concurso-publico-limeira-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795439296,
-        "data": "23/11/2026 13:08"
-    },
-    {
-        "titulo": "Zul+: veja como funciona o app da Estapar e como reservar uma vaga - Passageiro de Primeira",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbWtKbC01bE1xQkdZa1VZRXdZbms4VDJBeXRreGlVemZXRkhXc2w1NjdzYUk5a3Rxb0h6T241ZTdRZEZCY0haWHYwcy10R0N5NnB1aG5la0tJcXMxY0tiZ0dPQk1hcjRkcXFKUGR4QVhrbnBOazZHaWFQaUcwNzRGVjBGMzVROFZMOGgxbzBmMHg1NVBIQkZXcUw2a19sMWc?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795438844,
-        "data": "23/11/2026 13:00"
-    },
-    {
-        "titulo": "Prefeitura realiza audiência pública para discutir permuta de área",
-        "link": "https://difusorapiracicaba.com.br/prefeitura-realiza-audiencia-publica-para-discutir-permuta-de-area/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "difusorapiracicaba",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
-        "timestamp": 1795438800,
-        "data": "23/11/2026 13:00"
-    },
-    {
-        "titulo": "Percepção do Turismo: população pode participar de pesquisa online estadual",
-        "link": "https://difusorapiracicaba.com.br/percepcao-do-turismo-populacao-pode-participar-de-pesquisa-online-estadual/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "difusorapiracicaba",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
-        "timestamp": 1795438800,
-        "data": "23/11/2026 13:00"
-    },
-    {
-        "titulo": "CCL de Americana recebe workshop e shows essa quinta",
-        "link": "https://novomomento.com.br/ccl-americana-recebe-workshop-shows-quinta/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795438533,
-        "data": "23/11/2026 12:55"
-    },
-    {
-        "titulo": "Ministérios Públicos de São Paulo, Rio de Janeiro e a Uber se unem à campanha de conscientização sobre o fim da violência contra a mulher",
-        "link": "https://rapidonoar.com.br/ministerios-publicos-de-sao-paulo-rio-de-janeiro-e-a-uber-se-unem-a-campanha-de-conscientizacao-sobre-o-fim-da-violencia-contra-a-mulher/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2023/12/ministerio-publico-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795438529,
-        "data": "23/11/2026 12:55"
-    },
-    {
-        "titulo": "Refloresta Americana avança com mais de 4,1 mil mudas plantadas - SB Notícias",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYU1wbmFQY3NqRnNnZDlGcS1LeUx3ck9PazNjVjdOZzBqZUptXzZhUzMyWWNvMFdXWm5RcmNwYjd3dVZIM0VmQ1NLUXRuczhYNmlHSlJHOFJYNDVPeU5Jck1hZlBOaTM3WjlYSVdhQkUzcTBsdnJiQ3pBV0d1Z2phRUhEQzF3TWpXdThRTXhnaG8tNF9tS2FoSVBqVkV6Z2xZRXFMdEZn?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795437540,
-        "data": "23/11/2026 12:39"
-    },
-    {
-        "titulo": "Vídeo mostra momento em que caminhão carregado com aterro tomba durante conversão em Limeira",
-        "link": "https://rapidonoar.com.br/video-mostra-momento-em-que-caminhao-carregado-com-aterro-tomba-durante-conversao-em-limeira/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/caminhaotombandosite-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795437047,
-        "data": "23/11/2026 12:30"
-    },
-    {
-        "titulo": "Inmet põe Campinas e mais 4 cidades em alerta amarelo para tempestade com granizo e ventos de 60 km/h - O Tempo",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOanBSSUduSWNtYmVWcUsxTC1EelZpbXpBSkV1M0V4eXhZMHRMYzZ2cXZJUFVENlhYdzk4SkVPMmVjXzA0ZWhHRnNhR0VFN2FmMThHSjc2RkRoMVZiR2lDb0x6YWdpYUZnWkM4V29OZ180Tjcza253elRsTHBnbC03VEpEaW1oYnZreU1adm9zYm9JSENYVnkycHVCVEY3QlE0TmtZNXNGdFI3SUppanFXSUxOVFRkUVJHekRBTXdwcGpWN2lFSHUyNHk3SndiODJKVFlpd2xxa1NrYm9Q?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795436440,
-        "data": "23/11/2026 12:20"
-    },
-    {
-        "titulo": "CVM suspende registro da Ambipar e agrava crise",
-        "link": "https://novomomento.com.br/cvm-suspende-registro-da-ambipar/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795435855,
-        "data": "23/11/2026 12:10"
-    },
-    {
-        "titulo": "SB24Horas é finalista do Brasil Publisher Awards e coloca Santa Bárbara d’Oeste em destaque nacional",
-        "link": "https://sb24horas.com.br/sb24horas-e-finalista-do-brasil-publisher-awards-e-coloca-santa-barbara-doeste-em-destaque-nacional/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795435800,
-        "data": "23/11/2026 12:10"
-    },
-    {
-        "titulo": "Inmet põe Campinas e mais 4 cidades em alerta laranja de tempestade com ventos de 100 km/h e granizo - O Tempo",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHU5cXZ6MklUZHcteHM3Vko3Q3JEazNsQ0NzYW1ZNXM5ZnVia0Rpa3I4UHg3c0YxWkxiZWFrU2NLMmxGUGZ4N2ZfSzBoWGpROWhvaE96NVJhM1VSRVY2bl9ZclhlbU9HREZranRuLS1temZ3cDdCbTcxTXJhWFVtN285SGtHaFZoUWk4d0tLYzFwLV9LWnVFQ1g5Zy1DV1RxLWhJV094VUVJOEVwVk1ybXVKVVFieDFTR3dHanZSc2FfWXJfWGxPQXNOb0txX0l2TlNYUWw1Y3AzTjA?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795435405,
-        "data": "23/11/2026 12:03"
-    },
-    {
-        "titulo": "Moradores dos Pires se unem para transformar área de descarte de lixo em cartão-postal do bairro",
-        "link": "https://rapidonoar.com.br/moradores-dos-pires-se-unem-para-transformar-area-de-descarte-de-lixo-em-cartao-postal-do-bairro-sp/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/pires-1-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795434689,
-        "data": "23/11/2026 11:51"
-    },
-    {
-        "titulo": "Natal Solidário da Praça da Fraternidade chega dia 20/12",
-        "link": "https://novomomento.com.br/natal-solidario-praca-fraternidade-chega-dia-20/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/infraestrutura-scaled.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795434286,
-        "data": "23/11/2026 11:44"
-    },
-    {
-        "titulo": "CPFL Paulista alerta para golpes no fim de ano",
-        "link": "https://novomomento.com.br/cpfl-paulista-alerta-golpes-no-fim-de-ano/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795433415,
-        "data": "23/11/2026 11:30"
-    },
-    {
-        "titulo": "Ladrões de casa tacam o terror ao longo do feriado em Nova Odessa",
-        "link": "https://novomomento.com.br/ladroes-taca-terror-longo-feriado-m-nova-odessa/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795433281,
-        "data": "23/11/2026 11:28"
-    },
-    {
-        "titulo": "Flamengo conquista Brasileirão e Atlético-MG perde final da Sul-Americana - band.com.br",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjBxcE1SWkZ2ZEFQSGo4MWVoYVpkMkVwT3lWRURmMXZfZ293ZTlHeGFNYjdxVS15c1k1S3YwUFpudEtWXzJ2bThLQXFCQml2TXNyY005RGRSSjlVcXRkNzg4RHdnVDhvOEJtTDVpREw3X2xybEMzV0NOY0c1TExNMG95M0RGNC1xaExaNFpjdTVYaUl0MWZ2WUF0TzNQVzVvQlg5cTZ0aWdnUXhsdjRLSl9RVG1td0Jqam5TY1VQcWZsQUtv?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795432695,
-        "data": "23/11/2026 11:18"
-    },
-    {
-        "titulo": "Aos 28 anos, Flávia deixa filha e será sepultada nesta segunda após tragédia com linha de pipa em Piracicaba",
-        "link": "https://rapidonoar.com.br/aos-28-anos-flavia-deixa-filha-e-sera-sepultada-nesta-segunda-apos-tragedia-com-linha-de-pipa-em-piracicaba/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/aos-28-anos-flavia-deixa-filha-e-sera-sepultada-nesta-segunda-apos-tragedia-com-linha-de-pipa-em-piracicaba-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795432368,
-        "data": "23/11/2026 11:12"
-    },
-    {
-        "titulo": "Caminhão carregado com aterro tomba durante conversão em bairro de Limeira",
-        "link": "https://rapidonoar.com.br/caminhao-carregado-com-aterro-tomba-durante-conversao-em-bairro-de-limeira/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/caminhao-carregado-com-aterro-tomba-durante-conversao-em-bairro-de-limeira-1-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795431840,
-        "data": "23/11/2026 11:04"
-    },
-    {
-        "titulo": "Ginasta de Santa Bárbara conquista 4º lugar no Brasil e dois pódios em torneio nacional",
-        "link": "https://sb24horas.com.br/ginasta-de-santa-barbara-conquista-4o-lugar-no-brasil-e-dois-podios-em-torneio-nacional/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795431480,
-        "data": "23/11/2026 10:58"
-    },
-    {
-        "titulo": "CCL de Americana recebe workshop e shows nesta quinta-feira",
-        "link": "https://hjnews.com.br/ccl-de-americana-recebe-workshop-e-shows-nesta-quinta-feira/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1795431214,
-        "data": "23/11/2026 10:53"
-    },
-    {
-        "titulo": "Beatriz de Americana luta contra Hodgkin e ainda tem as contas do tratamento",
-        "link": "https://novomomento.com.br/beatriz-americana-luta-hodgkin-conta-tratamento/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795431096,
-        "data": "23/11/2026 10:51"
-    },
-    {
-        "titulo": "CPFL Paulista alerta para golpes envolvendo contas de energia no fim de ano",
-        "link": "https://sb24horas.com.br/cpfl-paulista-alerta-para-golpes-envolvendo-contas-de-energia-no-fim-de-ano/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795431000,
-        "data": "23/11/2026 10:50"
-    },
-    {
-        "titulo": "Papai Noel chega pelos trilhos: trem iluminado da Rumo estará em Americana nos dias 17 e 18 de dezembro",
-        "link": "https://sb24horas.com.br/papai-noel-chega-pelos-trilhos-trem-iluminado-da-rumo-estara-em-americana-nos-dias-17-e-18-de-dezembro/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795430520,
-        "data": "23/11/2026 10:42"
-    },
-    {
-        "titulo": "CUPRA KIRO encerra testes da nova geração GEN4 da Fórmula E em Madri; equipe completa 296 voltas",
-        "link": "https://sb24horas.com.br/cupra-kiro-encerra-testes-da-nova-geracao-gen4-da-formula-e-em-madri-equipe-completa-296-voltas/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795430100,
-        "data": "23/11/2026 10:35"
-    },
-    {
-        "titulo": "Trem iluminado da Rumo chega a Americana no dia 17 de dezembro",
-        "link": "https://hjnews.com.br/trem-iluminado-da-rumo-chega-a-americana-no-dia-17-de-dezembro/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1795429609,
-        "data": "23/11/2026 10:26"
-    },
-    {
-        "titulo": "Bolsonaro segue internado sem previsão de alta",
-        "link": "https://novomomento.com.br/bolsonaro-tem-piora-no-estado-de-saude-rins/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795429244,
-        "data": "23/11/2026 10:20"
-    },
-    {
-        "titulo": "Trem iluminado da Rumo chega a Americana no dia 17 de dezembro - Prefeitura de Americana",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Wd2hkSUg5WVY0TldBWUZoVF90MTc3WkZBN0dDek5RR29tcERzdEdFSXU0YWlyQmQ1dEZOVWs1UUc5YzBPSzVEbm1LNUxsVXR0TWlYME96LUdBUU45N1p1VGFwWmg2eDFtemxBOTJDREUyUkNjdEZQUHB3?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795428960,
-        "data": "23/11/2026 10:16"
-    },
-    {
-        "titulo": "Identificada jovem de 28 anos que morreu após linha de pipa atingir seu pescoço em rodovia de Piracicaba",
-        "link": "https://rapidonoar.com.br/identificada-jovem-de-28-anos-que-morreu-apos-linha-de-pipa-atingir-seu-pescoco-em-rodovia-de-piracicaba-sp/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/identificacao-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795428151,
-        "data": "23/11/2026 10:02"
-    },
-    {
-        "titulo": "O avanço da lei brasileira na proteção da mulher ao longo dos últimos 20 anos",
-        "link": "https://novomomento.com.br/avanco-lei-brasileira-protecao-mulher-ult-20ano/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795428033,
-        "data": "23/11/2026 10:00"
-    },
-    {
-        "titulo": "Refloresta Americana avança com mais de 4,1 mil mudas plantadas - Prefeitura de Americana",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZcHFGbmMxVHNVRC1QWVlEdi02T0g2aEd6ai1LVXpKeTJyRjJpR0J2c0dTdldObGI5NzIyN2kxT3o3TFdlZURnaWZja1p2a2VFN01ONTd0bDRONXR5RC1IYWJyNmg2WEdabHZWVzdaY2JMdGNOZ3FFSV9B?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795427700,
-        "data": "23/11/2026 09:55"
-    },
-    {
-        "titulo": "CCL de Americana recebe workshop e shows nesta quinta-feira - Prefeitura de Americana",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYUM1Vmc5dVdrckNhVmlsT1V1cDFIYTM4d2xmT1NDOEQ4T3FuTnowUmNwV3QtY1Y3ZHl5T0hvVk1pakxxcEN0MFprc2FVMUdfamROaFNjbzJtejFOOVAxMmc5T2RWejV5SjlEVUxfbEd6VHBBVHBqMXd3?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795427340,
-        "data": "23/11/2026 09:49"
-    },
-    {
-        "titulo": "Polícia recupera motocicleta furtada e apreende adolescente no Abílio Pedro, em Limeira",
-        "link": "https://rapidonoar.com.br/policia-recupera-motocicleta-furtada-e-apreende-adolescente-no-abilio-pedro-em-limeira/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/policia-recupera-motocicleta-furtada-e-apreende-adolescente-no-abilio-pedro-em-limeira-1-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795427128,
-        "data": "23/11/2026 09:45"
-    },
-    {
-        "titulo": "Briga entre irmãos que terminou em tentativa de homicídio em Limeira envolvia cuidados com irmã de 82 anos",
-        "link": "https://rapidonoar.com.br/briga-entre-irmaos-que-terminou-em-tentativa-de-homicidio-em-limeira-envolvia-cuidados-com-irma-de-82-anos/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/desentendimento-familiar-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795426809,
-        "data": "23/11/2026 09:40"
-    },
-    {
-        "titulo": "Black Friday: Como aproveitar a data com menos estresse",
-        "link": "https://novomomento.com.br/black-friday-como-aproveitar/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795425745,
-        "data": "23/11/2026 09:22"
-    },
-    {
-        "titulo": "Messi é comparado a Neymar com atitude contra ex-São Paulo - LANCE!",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVBwR1FSVUhTY0ZyMmdTQmtFc2c2d0RNbzVpNXBCUkhuNE9ZbGtTNEhpdFhVZVdISTBqZnpmMGFMMnA2dy00V0FqREVNR04zbmhrTk9MajY4Znh2TEMwaVJEVXpWU3Z3dEoxc3ZCOVhURjE2d3JYU1VwV080Zzl5eXNXblQ0ZWh6d1BXQTRhR1pFN0pGQ1BhSXhwdDhrZ2YxMWY4ZQ?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795423467,
-        "data": "23/11/2026 08:44"
-    },
-    {
-        "titulo": "Americana promove mutirão gratuito de Implanon em 28 de novembro",
-        "link": "https://hjnews.com.br/americana-promove-mutirao-gratuito-de-implanon-em-28-de-novembro/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1795423352,
-        "data": "23/11/2026 08:42"
-    },
-    {
-        "titulo": "IA crava vencedor de Botafogo e São Paulo pelo Brasileirão - LANCE!",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQXVuemtWU2VCMzdOOXRZZW1ZZnJ5c2gzaUJOR1lHRUowdjJsc0RnaFJOb3FCNlZBdGpOcFh0WUdYbjU1bUE1WGtRckNoUEZDSXBPa2VWRlkxcVdWSXF2TW94UmpWVy1haWI3eExVY3FkUnVoNm8wbjlsTUJPN0ZzZFhyYWVKakdaWTZsbDlmTDJ0Skg5U3RuRGVnR2dmWWVXNmNEdA?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795423200,
-        "data": "23/11/2026 08:40"
-    },
-    {
-        "titulo": "Tivoli Shopping terá Black Week com descontos de até 70% a partir de segunda-feira",
-        "link": "https://hjnews.com.br/tivoli-shopping-tera-black-week-com-descontos-de-ate-70-a-partir-de-segunda-feira/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1795421943,
-        "data": "23/11/2026 08:19"
-    },
-    {
-        "titulo": "Saúde e zeladoria dominam reclamações em Nova Odessa",
-        "link": "https://novomomento.com.br/saude-zeladoria-dominam-reclamacoes-nova-odessa/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795421711,
-        "data": "23/11/2026 08:15"
-    },
-    {
-        "titulo": "Sebrae abre inscrições para capacitação voltada a empreendedores negros",
-        "link": "https://sb24horas.com.br/sebrae-abre-inscricoes-para-capacitacao-voltada-a-empreendedores-negros/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795421368,
-        "data": "23/11/2026 08:09"
-    },
-    {
-        "titulo": "Resultado da Loteria Federal 6119 (22/11/2026): bilhetes sorteados - Conexão Itajubá",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOajU3eW1XNUx3ek1xMl9SN3M2LXkzMkFVS2lpNm9RaGtoOWoxcl9ZYmNUNmo1RVhmbGlyak1SM2NHcmd4SUhTbWhrYm5FaXptSEtIdm9JR2pHamhDa3Z1aXlHNDNLWXg0UlE4ZEx2dThBZW1KNkxPUzRraGxzNW5LOWFLdHl4ckp4S1h2emVBR0pDcXdMMmN2dU9xQTNlSWxDaHNJM0FxdndKbDdReVM0am93?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795420972,
-        "data": "23/11/2026 08:02"
-    },
-    {
-        "titulo": "Iron Podcast debate consórcio e financiamento e revela estratégias para conquistar bens com planejamento financeiro",
-        "link": "https://sb24horas.com.br/iron-podcast-debate-consorcio-e-financiamento-e-revela-estrategias-para-conquistar-bens-com-planejamento-financeiro/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795420800,
-        "data": "23/11/2026 08:00"
-    },
-    {
-        "titulo": "Justiça americana declara culpado homem que teria dado início a incêndio em Los Angeles em 2025 - Estadão",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPckQyUkJRaFVJVjVxeGxmMkc4S1FFSkpZY2VuNXZpTmZ6d2VRS0VVa0xFclo3aUd6SXduUG5CZzlTejZtMHM3aE5TMmF2ZDB0SWhQOFJzVjZBZEZoUUFiOU9rTVhkMlkxYkN1RGRGRmpIbE5VX3VZUlRETm1rTUZyQmNqbkxkUEgxb0drUDd6YmEtOXJ1YmFVa011MWNWSnZ1ZE5FbXpaZ2ZSSGg0YVFrSzdrai1CODRRNmZaM3FFdExJd2JwMDJJbzhOamxPVktPNFJVeVFhV0dhVEhBYTAtZHFCSQ?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795420204,
-        "data": "23/11/2026 07:50"
-    },
-    {
-        "titulo": "Botafogo x São Paulo: cariocas tentam se afastar da zona de queda, e paulistas miram a Sul-Americana - Muita Informação",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQck9tN3dEbWtYVUFoMTlHM2JpR2YydE8zNUJmMG43M1BwUFJudkhEeGtzR3RXUmNNem51dGo3M3h5VU44Y0h3QWVwMGllUGFCbW5mSUg4MS02RzZneFMxWFJJT19QZnhfNmZCX0tGU2FVUVB0MDZVWmk5TndNbV9odU9XcWxzYWFXaXdxcWx1Q2FCVG4xeWRFeENPMDZVZG56R3BwcEFPaHlnUjJKSms1ODN3QVJuM1hjMldZeHZKQ0hDTURuNXZsWnNUMHNybHhlZ2M5Sw?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795416600,
-        "data": "23/11/2026 06:50"
-    },
-    {
-        "titulo": "São Paulo visita o Botafogo para apagar má fase e chegar aos esperados '45 pontos de Crespo' - Terra",
-        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSnppSmYtM0pxSG8zRnBrMXNwcUhPUlFqMlNXY2tOZDkwTWZXaWVoUG4zY3psaHhRQTZaZklWQnQ5Tk5zNUphZ1pCRFFNMXNLWXdXTlh3Z0Ixc0IyQ3d1UEtmSDBzTkF6RHhueWU0X1Y1WmJ6czlDczJaZUhNQ3dLUnVJcENKMzNnV2JTV3RkX3h5RThtWDFrUGpIb0MySlM0Z2hNWUVDclN2YmhVZzJBTmNCUDFzRHJ6d3NJRm8weGd5QUdBU0lqRXQ5ckpEV2hEVFpaMnI2a1VkcXhlWGR6WXpMM2RnMGJVdDVJNFV6Vm42azZIcVVYRUtuSV83TlVSVFFRVVhQQjhPdw?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795412460,
-        "data": "23/11/2026 05:41"
-    },
-    {
-        "titulo": "Chitãozinho e Xororó anunciam aposentadoria dos palcos após 56 anos de carreira",
-        "link": "https://hjnews.com.br/chitaozinho-xororo-aposentadoria-palcos/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1795393107,
-        "data": "23/11/2026 00:18"
-    },
-    {
-        "titulo": "PAT disponibiliza 100 vagas de emprego hoje- destaque mecânico montador",
-        "link": "https://novomomento.com.br/pat-disponibiliza-100-vagas-de-emprego/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795390408,
-        "data": "22/11/2026 23:33"
-    },
-    {
-        "titulo": "Sem tempo? Microtreinos podem ajudar",
-        "link": "https://novomomento.com.br/sem-tempo-microtreinos-podem-ajudar/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795385431,
-        "data": "22/11/2026 22:10"
-    },
-    {
-        "titulo": "Homem agride mãe e filha e acaba preso pela PM em Limeira",
-        "link": "https://rapidonoar.com.br/homem-agride-mae-e-filha-e-acaba-preso-pela-pm-em-limeira-sp/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2022/05/pm-viatura-plantao-delegacia-Limeira-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795384922,
-        "data": "22/11/2026 22:02"
-    },
-    {
-        "titulo": "Obituário de Limeira e região: Veja os falecimentos ocorridos neste domingo (22)",
-        "link": "https://rapidonoar.com.br/obituario-de-limeira-e-regiao-veja-os-falecimentos-ocorridos-neste-domingo-22-3/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2020/05/lista-falecimentos-obituario.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795383734,
-        "data": "22/11/2026 21:42"
-    },
-    {
-        "titulo": "Temporais atingem 46 municípios do RS e deixam 25 mil pessoas afetadas",
-        "link": "https://hjnews.com.br/temporais-rs-46-municipios-25-mil-afetados/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1795382719,
-        "data": "22/11/2026 21:25"
-    },
-    {
-        "titulo": "Joelhos e atividade física: 6 erros comuns",
-        "link": "https://novomomento.com.br/joelhos-e-atividade-fisica-6-erros-comuns/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795382117,
-        "data": "22/11/2026 21:15"
-    },
-    {
-        "titulo": "Homem se afoga em piscina e é levado para a Santa Casa em Limeira",
-        "link": "https://rapidonoar.com.br/homem-se-afoga-em-piscina-e-e-levado-para-a-santa-casa-em-limeira/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/afogamento-em-piscina-no-nobreville-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795381812,
-        "data": "22/11/2026 21:10"
-    },
-    {
-        "titulo": "Mike Tyson retorna ao Brasil após 15 anos e causa alvoroço",
-        "link": "https://novomomento.com.br/mike-tyson-retorna-brasil-15-anos-alvoroco/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795378937,
-        "data": "22/11/2026 20:22"
-    },
-    {
-        "titulo": "49 anos dedicados ao trabalho: morre o gerente José Wilson aos 65 anos em Limeira",
-        "link": "https://noticiadelimeira.com.br/2026/11/22/49-anos-dedicados-ao-trabalho-morre-o-gerente-jose-wilson-aos-65-anos-em-limeira/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
-        "portal": "noticiadelimeira",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo.svg",
-        "timestamp": 1795377053,
-        "data": "22/11/2026 19:50"
-    },
-    {
-        "titulo": "Mulher morre ao ser atingida por linha de pipa em rodovia de Piracicaba",
-        "link": "https://rapidonoar.com.br/mulher-morre-ao-ser-atingida-por-linha-de-pipa-em-rodovia-de-piracicaba/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/mulher-morta-por-linha-de-pipa-em-piracicaba-00-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795376697,
-        "data": "22/11/2026 19:44"
-    },
-    {
-        "titulo": "Cidade de São Paulo entra em estado de atenção para alagamentos e Defesa Civil emite alerta severo",
-        "link": "https://hjnews.com.br/sp-estado-de-atencao-alagamentos-alerta-severo-defesa-civil/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1795376633,
-        "data": "22/11/2026 19:43"
-    },
-    {
-        "titulo": "Guardas da ROMU prendem casal com drogas no Profilurb, em Limeira",
-        "link": "https://hjnews.com.br/casal-preso-drogas-profilurb-limeira/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1795376272,
-        "data": "22/11/2026 19:37"
     }
 ]
