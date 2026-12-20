@@ -1,5 +1,95 @@
 [
     {
+        "titulo": "Limeirense Miguel Lombardi é diplomado para o quarto mandato como deputado federal",
+        "link": "https://rapidonoar.com.br/limeirense-miguel-lombardi-e-diplomado-para-o-quarto-mandato-como-deputado-federal/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/miguel-diplomacao-limeira-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797789961,
+        "data": "20/12/2026 18:06"
+    },
+    {
+        "titulo": "Mauro Vieira afirma em despedida que o Brasil superou o isolamento internacional",
+        "link": "https://sb24horas.com.br/mauro-vieira-afirma-em-despedida-que-o-brasil-superou-o-isolamento-internacional/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1797789210,
+        "data": "20/12/2026 17:53"
+    },
+    {
+        "titulo": "Protetor solar: qual a ação esperada do produto para barrar os efeitos maléficos da radiação?",
+        "link": "https://novomomento.com.br/protetor-solar-aca-espera-barra-efeito-radiacao/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797788608,
+        "data": "20/12/2026 17:43"
+    },
+    {
+        "titulo": "Ciclista é atropelado ao tentar atravessar a rodovia Limeira-Iracemápolis e fica em estado grave",
+        "link": "https://rapidonoar.com.br/ciclista-e-atropelado-ao-tentar-atravessar-a-rodovia-limeira-iracemapolis-e-fica-em-estado-grave/",
+        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/acidente-bike-carro-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
+        "portal": "rapidonoar",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
+        "timestamp": 1797787072,
+        "data": "20/12/2026 17:17"
+    },
+    {
+        "titulo": "Após acidente, condomínio fica 15h sem energia em Americana",
+        "link": "https://novomomento.com.br/acidente-condominio-15h-energia-americana/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797786633,
+        "data": "20/12/2026 17:10"
+    },
+    {
+        "titulo": "Pesquisa revela que maioria dos consumidores deixa compras de Natal para a última semana",
+        "link": "https://sb24horas.com.br/pesquisa-revela-que-maioria-dos-consumidores-deixa-compras-de-natal-para-a-ultima-semana/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1797782037,
+        "data": "20/12/2026 15:53"
+    },
+    {
+        "titulo": "Lula rejeita submissão a líderes estrangeiros e defende fortalecimento de bloco regional",
+        "link": "https://sb24horas.com.br/lula-rejeita-submissao-a-lideres-estrangeiros-e-defende-fortalecimento-de-bloco-regional/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1797781953,
+        "data": "20/12/2026 15:52"
+    },
+    {
+        "titulo": "Como montar uma ceia de Natal inclusiva?",
+        "link": "https://novomomento.com.br/como-montar-uma-ceia-de-natal-inclusiva/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797781638,
+        "data": "20/12/2026 15:47"
+    },
+    {
+        "titulo": "Parque Ecológico conclui revitalização da comunicação visual",
+        "link": "https://novomomento.com.br/parque-ecologico-revitaliza-comunicacao-visual/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1797781408,
+        "data": "20/12/2026 15:43"
+    },
+    {
+        "titulo": "WEC Rolex 6 Horas de São Paulo 2027: datas, local e informações - Portal Radar",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1INGJqTEtTWU96UjJMMFhmdGtWLTRYX0lQU0tnSkR0N19sT3BJN0NXZWRycjZ6QVBteVhkNlI0SjlJbFJBQjE4akVBeVVMaVJPZDhpQ0tkMVBZSlMwbzZGYlFGWklvejBXcl8zdTgxLW9RMktrZHpqX3RR?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797779719,
+        "data": "20/12/2026 15:15"
+    },
+    {
         "titulo": "“Como é que resolve? Não sei”, diz Tarcísio sobre enchentes em SP",
         "link": "https://portaldeamericana.com/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-sp/",
         "imagem": "https://wsrv.nl/?url=i0.wp.com/portaldeamericana.com/wp-content/uploads/2026/12/img_0082.jpeg?resize=150%2C150&quality=82&strip=all&ssl=1&w=400&h=200&fit=cover&output=jpg",
@@ -106,6 +196,24 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
         "timestamp": 1797768006,
         "data": "20/12/2026 12:00"
+    },
+    {
+        "titulo": "EnCantos e Luzes de Natal é encerrado com shows gospel em Americana - Região Hoje",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMkJjZ0hlYXNIU3pDRU90VDNyTnBHWm5ZUFVGZGMtX0hBa0t4QkZ4OF9EZHVmNjBhZnA3NlBDTElLdXBqdW5xbW5seElHeW9PSUtrTXVPbkpFZDdheDBsd29wUEFSWTFBbUZIb1p4TW5aWFA2RnRqc3pETDBXQkM0TGxXcERxdERCa0NPMm5tY3VHZ016Z0tyYWJ1TTNFMU5YUVRKZ3NQY1FabFRSd3JrdTJVdWpQT2MyQ3hYcFRaei1XdHJNRnVpQ05mLVlxTjB1ZXVSRQ?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797767580,
+        "data": "20/12/2026 11:53"
+    },
+    {
+        "titulo": "Polícias de SP prendem e apreendem 568 infratores e tiram mais de meia tonelada de drogas das ruas por dia desde 2023 - Portal VV8",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQX2xlVXpOeFFyUlRiZ2JtTmFnTmNWUGlyVVlkVzVPZDltSzNGM0gxOF8tbVdVUkZNOXp1M1JDTGJ5VkFoajA3aFFOdnRsemZCcUNSb3hVcUJFR1BaRDFpalJSM2ZwUWc0bEl4UnpLajhlSGotUmpaaGJ6SWs4WEZvNE9jWEFkYkstdkhheTJEU1dhbXotUnZuNFdvMng3bjJGS29UUDhyMl9DQVB2UDZIbXo1SUNESm5oQWhGU2xKUk9SZm1WN0JIcERQWTNlMFhXQWlfZGJYc3ozTVdvbTRHaWMwSG4xdzRBQTRuUg?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797766023,
+        "data": "20/12/2026 11:27"
     },
     {
         "titulo": "PAT de Americana disponibiliza 168 vagas de emprego",
@@ -349,6 +457,15 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
         "timestamp": 1797719455,
         "data": "19/12/2026 22:30"
+    },
+    {
+        "titulo": "Apoiado pela Suzano, projeto supera meta e beneficia 409 meninas com aulas de natação em Americana - Região Hoje",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSkVTMGEzRUozYVZsRGJwcFIzNGdCYWd2Vnkwc0tiWkk5VzA0dU1zQjZXT2UzZG0zOXFOOG5JMHJQQnNYLWhfNjRQUzhtbktVZzFvVVRsOW1tMVNoLXQyY1F3UUY0YmU5RzBrNFYxSjQxeUFfLXdLUXJnS0ZVNG9JWmlNNERrV3U4blZjaG5QSWxoNVE4eW5XRWhBb0pxWmpqNjZVZDNfeGpRdF8xV1VTdG50OVAxbERsX0NjZkMwY2NoWjJpcUIxSFBsTUFTMXp2MU9LMkJhRFprVS1qdWlCV3NwMUszUm5kNUhuTXB4d3JZSXV6RElKMzBXU3o?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797718560,
+        "data": "19/12/2026 22:16"
     },
     {
         "titulo": "Menino de 5 anos morre ao ser atingido por linha de pipa enquanto pedalava em Hortolândia",
@@ -891,6 +1008,15 @@
         "data": "19/12/2026 05:38"
     },
     {
+        "titulo": "Previsão do tempo para Pedreira (SP) indica sol com nuvens e chuva rápida - Portal VV8",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb21WTEJDZVRuaFhHSWo2aGxCU001V3pDLWZXOWZjRDRKd2VtMUxPbEZORkNiQ05MVzB4YzhUN0Q4UHM5ZWlsN1JfMFJZdU9aWUxRUjNoUVZmYTRGMHYwd01Lcmh5TndQenotaWVxQjB6cnE4S3ZGSlBORE1qdXFQczRuck1jWmk4REFURGJ1Q3JRZ09yb2JKckpLaVVpVmpXdUN3cDM0YmxwMW5rRkJV?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797650254,
+        "data": "19/12/2026 03:17"
+    },
+    {
         "titulo": "Brasileiro comanda empresa com agentes de IA que fazem o trabalho de uma equipe de R$ 507 mil por mês",
         "link": "https://novomomento.com.br/brasileiro-agentes-ia-trabalho-equipe-r507mil/",
         "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
@@ -898,6 +1024,15 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
         "timestamp": 1797649255,
         "data": "19/12/2026 03:00"
+    },
+    {
+        "titulo": "Previsão do tempo para Vinhedo (SP) indica sol com nuvens e chuva rápida - Portal VV8",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWWlVMHJIVlBNT0VnV1luTnlQRGplMVB0UWpUUlJQTi03ZzhBcTF6emJqeDRWdl9HaHRzV0tJVURZZWt1cEFGNHhWckp0ZTNHSlpMSVBuNkp5ZnQwb09rcUJUUDkwY2N2S0o3QjQtSjFMS0JRUy0yaXlaQmRfV093SmNBaWhJY25fSzlycS1sdWdjZy1XX2VSdlNkTU82dGVSMU5CZ0RKUFgwMXhldFE?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797647018,
+        "data": "19/12/2026 02:23"
     },
     {
         "titulo": "Previsão do tempo hoje para Americana (SP): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal - G1",
@@ -1089,6 +1224,15 @@
         "data": "18/12/2026 20:22"
     },
     {
+        "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz - Portal VV8",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWgyM3RHS0JjOTdaNk05cC1JU0VDMUFWZU1nYkNHRkhKRzhUV1JWRlVDeFowclBpTVBjeXN2NHlkd0RMMEZYQmJTR0lhcm1mTzlzS2wtX0h5clFFQ3AyWE0yNm5tWWtUS1VELTV6Rmo1N0J6NGhlM21YRkpYMUhmNTllelk4QWhOQ2s4UVY0Q013bW80OWhTVTFYTUw3emNoYXpjY0g2UHRzZw?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797623644,
+        "data": "18/12/2026 19:54"
+    },
+    {
         "titulo": "A IA deu a resposta. Como saber se o aluno entendeu?",
         "link": "https://novomomento.com.br/ia-deu-resposta-como-saber-se-o-aluno-entendeu/",
         "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
@@ -1141,6 +1285,15 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
         "timestamp": 1797620694,
         "data": "18/12/2026 19:04"
+    },
+    {
+        "titulo": "Franco Sardelli é diplomado deputado estadual de São Paulo - Jornal Americanense",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZSRG9nREV5X05seWNHM0otaEkwZnZJLUcwVlVldktVc25veXdid0ZvUkhEUmRVb185VHJvLW5XTjhYUlFfOW5xalVaYUFsc2w3MjFMZUR6MTJfek9ESGwyT0xPNHFDeWJydW1QSG85dGo3eWJfNk9mR0VZUHpKNk5hdDN6bUVEX1FtSXZhekdrdGRhY2FYUHAxWGpiWEhHQkZtVA?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1797618966,
+        "data": "18/12/2026 18:36"
     },
     {
         "titulo": "Inclusão não se faz com um professor sozinho na sala",
@@ -17845,158 +17998,5 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
         "timestamp": 1795890134,
         "data": "28/11/2026 18:22"
-    },
-    {
-        "titulo": "Polícia encontra arsenal em fundo falso e bunker de 16 metros em chácara de Rio Claro",
-        "link": "https://rapidonoar.com.br/policia-encontra-arsenal-em-fundo-falso-e-bunker-de-16-metros-em-chacara-de-rio-claro/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/face-rio-claro-armamento-prisao-2-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795889370,
-        "data": "28/11/2026 18:09"
-    },
-    {
-        "titulo": "Desfile Afro reúne crianças, adolescentes e idosos no Jardim Ipanema, em Limeira",
-        "link": "https://noticiadelimeira.com.br/2026/11/28/desfile-afro-reune-criancas-adolescentes-e-idosos-no-jardim-ipanema-em-limeira/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "noticiadelimeira",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo.svg",
-        "timestamp": 1795888987,
-        "data": "28/11/2026 18:03"
-    },
-    {
-        "titulo": "Palmeiras faz 1-0 no Estudiantes e leva o tetra da Libertadores",
-        "link": "https://novomomento.com.br/palmeiras-0-0-estudiantes-intervalo/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795888285,
-        "data": "28/11/2026 17:51"
-    },
-    {
-        "titulo": "Homem é preso após polícia encontrar drogas, revólver e R$ 7,6 mil em Limeira",
-        "link": "https://rapidonoar.com.br/homem-e-preso-apos-policia-encontrar-drogas-revolver-e-r-76-mil-em-limeira/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/arma-prisao-2-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795888094,
-        "data": "28/11/2026 17:48"
-    },
-    {
-        "titulo": "Palmeirenses lotam sede da Mancha Alvi Verde em Limeira para acompanhar final da Libertadores",
-        "link": "https://rapidonoar.com.br/palmeirenses-lotam-sede-da-mancha-alvi-verde-em-limeira-para-acompanhar-final-da-libertadores/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/comemoracao-esporte-palmeiras-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795887178,
-        "data": "28/11/2026 17:32"
-    },
-    {
-        "titulo": "Vereadoras se reúnem pra regulamentar Procuradoria da Mulher",
-        "link": "https://novomomento.com.br/vereadoras-reunem-regulamnt-procuradoria-mulher/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795884051,
-        "data": "28/11/2026 16:40"
-    },
-    {
-        "titulo": "Polvos de crochê levam conforto aos bebês da UTI Neonatal",
-        "link": "https://novomomento.com.br/polvos-croche-conforto-bebes-uti-neonatal/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795882792,
-        "data": "28/11/2026 16:19"
-    },
-    {
-        "titulo": "Prefeitura realiza limpeza de pontos atingidos por alagamentos",
-        "link": "https://novomomento.com.br/prefeitura-limpeza-pontos-atingidos-alagamentos/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795880913,
-        "data": "28/11/2026 15:48"
-    },
-    {
-        "titulo": "Chefona de Tarcísio cotada para vir a prefeita em SP",
-        "link": "https://novomomento.com.br/chefona-tarcisio-cotada-para-vir-prefeita-em-sp/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795879363,
-        "data": "28/11/2026 15:22"
-    },
-    {
-        "titulo": "Lula afirma que Brasil terá muito orgulho de Roberto Trabuco",
-        "link": "https://sb24horas.com.br/lula-afirma-que-brasil-tera-muito-orgulho-de-roberto-trabuco/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795879180,
-        "data": "28/11/2026 15:19"
-    },
-    {
-        "titulo": "Estudiantes pode dar à Argentina domínio inédito do continente - Jornal de Brasília",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3BQNVk5SXJ1MWNaUTMtRGM4YzlpTU81ak55QVFuY2RxbGRvNng5bWgxMi1HZk9QVGlrRUlIWWpJLW01RGdPX0tJU2pkcG9hN3JKR3ViMXZNMEYyc3BHR3N1Q0ZGb2dCTk12d2FlelNNRFR0R1BlWlBCZzFmOVRlSUdmODdwTHhkZE5nLVhIMm1PWEY4amUtNGRkM0N2M3RZcmMySFZ3?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795878788,
-        "data": "28/11/2026 15:13"
-    },
-    {
-        "titulo": "Lula pede desculpas por declaração sobre a saúde de Fernando Henrique Cardoso",
-        "link": "https://sb24horas.com.br/lula-pede-desculpas-por-declaracao-sobre-a-saude-de-fernando-henrique-cardoso/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1795878659,
-        "data": "28/11/2026 15:10"
-    },
-    {
-        "titulo": "Dona Antônia Pires Pereira morre aos 80 anos e deixa saudades de quem teve o privilégio de conhecê-la",
-        "link": "https://rapidonoar.com.br/dona-antonia-pires-pereira-morre-aos-80-anos-e-deixa-saudades-de-quem-teve-o-privilegio-de-conhece-la/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/11/dona-iolanda-morte-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1795876082,
-        "data": "28/11/2026 14:28"
-    },
-    {
-        "titulo": "Projeções para energia solar e baterias em 2027",
-        "link": "https://novomomento.com.br/projecoes-para-energia-solar-e-baterias-em-2027/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1795875901,
-        "data": "28/11/2026 14:25"
-    },
-    {
-        "titulo": "Motorista morre após colidir contra pilar de viaduto em Americana - Portal VV8",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemVmOGxWYnJUYUR1QzB2cVh5OEFqWmJ3NWdudFQyVUJXby1ZeHFHbU5MQ3FJQ3g4VUc2RXBkbjNwVWoxV2NqdUh6YkthbW5BQWx3alRHd3ptTEhENVNoTGNlUFliMXhFd3hTR0FybXJUWGZwSjV1QzJfb090TkVpUDJ1WmNKWE5vRVh1NXBfeFpnVXhLT2FkS0R5cXQtb2pLRGZYYlpEbw?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795874731,
-        "data": "28/11/2026 14:05"
-    },
-    {
-        "titulo": "Americana (SP): motorista morre em acidente na SP-304; saiba mais - Diário do Estado",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDNCdGRvZ2x1TDMtZHBUU2ZIOEIweG5nM2RueklIVFVtdXhwdlhGdllObjN4ME5CMWptX2taMFlOY2tJYjAzMGRoYlhXdXZ2MjNZNFpmRE5rSG5VSzF1WEt6LUtHeGZMOE1wNHNvWFNNLWpwT2RqczNGQ3gyUnZ3eG9sUUNHd0tSYmU5N19GdW5vSHpsUDliOFZn?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795874420,
-        "data": "28/11/2026 14:00"
-    },
-    {
-        "titulo": "Motorista morre após carro bater contra pilar de viaduto em rodovia de Americana - redeutv.com.br",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkl3b3ZYRFVkSDlvTUV5VkoxZE01NjB1MVZxRUlTYnU3bDJlWDJaUFp6OE1nRTlaOWZMOHZTdnNBeVRKTlNKNTgxRWVzOGNRRTEwdEtPVHNsdEdTdlNaN1JNLXZxT3N6WktGSlpMLUI2ZzlyTk5hXzlIX1hKcDBZMnRWbU1xRHJxTUppcnMzQ0RwNFN0Y1N3a25HVG1wNjEyQ1JYbkFn?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1795873800,
-        "data": "28/11/2026 13:50"
     }
 ]
