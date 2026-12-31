@@ -1,5 +1,131 @@
 [
     {
+        "titulo": "Nova legislação protege Bolsa Família de trabalhadores temporários rurais",
+        "link": "https://sb24horas.com.br/nova-legislacao-protege-bolsa-familia-de-trabalhadores-temporarios-rurais/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798693209,
+        "data": "31/12/2026 05:00"
+    },
+    {
+        "titulo": "Quando a vontade de urinar faz a pessoa planejar cada saída de casa",
+        "link": "https://novomomento.com.br/vontade-urinar-pessoa-planejar-cada-saida-dcasa/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1798692021,
+        "data": "31/12/2026 04:40"
+    },
+    {
+        "titulo": "Ministro do STF diminui pena de ex-integrantes da cúpula da PMDF",
+        "link": "https://sb24horas.com.br/ministro-do-stf-diminui-pena-de-ex-integrantes-da-cupula-da-pmdf/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798690527,
+        "data": "31/12/2026 04:15"
+    },
+    {
+        "titulo": "Polícia Federal estrutura operação de segurança para a posse presidencial",
+        "link": "https://sb24horas.com.br/policia-federal-estrutura-operacao-de-seguranca-para-a-posse-presidencial/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/policia-scaled.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798690219,
+        "data": "31/12/2026 04:10"
+    },
+    {
+        "titulo": "Banco Central lança concurso público com 150 vagas e inédita regra de equilíbrio de gênero",
+        "link": "https://sb24horas.com.br/banco-central-lanca-concurso-publico-com-150-vagas-e-inedita-regra-de-equilibrio-de-genero/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798686328,
+        "data": "31/12/2026 03:05"
+    },
+    {
+        "titulo": "Ministro atribui impacto no emprego formal a conflitos globais e tarifas dos EUA",
+        "link": "https://sb24horas.com.br/ministro-atribui-impacto-no-emprego-formal-a-conflitos-globais-e-tarifas-dos-eua/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798686012,
+        "data": "31/12/2026 03:00"
+    },
+    {
+        "titulo": "Presidente divulga novos nomes para completar os 41 ministérios de seu quarto mandato",
+        "link": "https://sb24horas.com.br/presidente-divulga-novos-nomes-para-completar-os-41-ministerios-de-seu-quarto-mandato/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798680622,
+        "data": "31/12/2026 01:30"
+    },
+    {
+        "titulo": "Tesouro Nacional registra alta de 1,82% na dívida pública federal em novembro",
+        "link": "https://sb24horas.com.br/tesouro-nacional-registra-alta-de-182-na-divida-publica-federal-em-novembro/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798679129,
+        "data": "31/12/2026 01:05"
+    },
+    {
+        "titulo": "Entra em vigor a Lei Antidesmatamento da União Europeia com impactos para o agronegócio brasileiro",
+        "link": "https://sb24horas.com.br/entra-em-vigor-a-lei-antidesmatamento-da-uniao-europeia-com-impactos-para-o-agronegocio-brasileiro/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798678821,
+        "data": "31/12/2026 01:00"
+    },
+    {
+        "titulo": "Secretaria de Estado da Saúde de SP estabelece medidas emergenciais para ampliar climatização em hospitais paulistas - Portal VV8",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZElLQzhYSjZnUVhqV0hzMS1fU0hLcUhQaDIwUTMyXzNZekhSam9mc0JfY1FCYVBOQTF5MVc4QVVab2hBU2JKQm1YSzBXYXp4Wm9fVEdVQkNhdnR3QUJZZXBNRDFtWHEyX3hFLVNQcWRiNEsxakpLY2RETTZiRFpxNE1Id2ZkdVR5VjhLa2s3T3FISW92X3VJMHFYZDdWOThEaHdUSXppa3N2ZGtKQVp0RlI2eHlHQVlFWlJuT0FhTjF4NFoxZHlfa1I5Z3phamlsUGdRcDhkWU1QLXNtQUVreXNXSjNoclRZZzdj?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1798675747,
+        "data": "31/12/2026 00:09"
+    },
+    {
+        "titulo": "Empresa Brasil de Comunicação prepara cobertura multiplataforma para a posse presidencial e festival cultural",
+        "link": "https://sb24horas.com.br/empresa-brasil-de-comunicacao-prepara-cobertura-multiplataforma-para-a-posse-presidencial-e-festival-cultural/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798673740,
+        "data": "30/12/2026 23:35"
+    },
+    {
+        "titulo": "Lula pretende projetar Marina Silva em atuação internacional na área ambiental",
+        "link": "https://sb24horas.com.br/lula-pretende-projetar-marina-silva-em-atuacao-internacional-na-area-ambiental/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
+        "portal": "sb24horas",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
+        "timestamp": 1798673409,
+        "data": "30/12/2026 23:30"
+    },
+    {
+        "titulo": "Pickleball combinação de exercício, convivência e vontade de continuar",
+        "link": "https://novomomento.com.br/pickleball-combin-exercicio-convive-vontad-cont/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1798672535,
+        "data": "30/12/2026 23:15"
+    },
+    {
+        "titulo": "5 séries da Netflix para praticar o idioma enquanto aproveita as festas de fim de ano",
+        "link": "https://novomomento.com.br/5-series-netflix-praticar-idioma-festas-fim-ano/",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "novo momento",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
+        "timestamp": 1798668027,
+        "data": "30/12/2026 22:00"
+    },
+    {
         "titulo": "Motociclista fica em estado grave após atropelar mulher que parou para ver acidente em Limeira",
         "link": "https://rapidonoar.com.br/motociclista-fica-em-estado-grave-apos-atropelar-mulher-que-parou-para-ver-acidente-em-limeira/",
         "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/moto-atropelamento-cachorro-4-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
@@ -285,6 +411,15 @@
         "portal": "sb24horas",
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
         "timestamp": 1798647325,
+        "data": "30/12/2026 16:15"
+    },
+    {
+        "titulo": "Avanço da direita e atuação dos EUA desafiam integração latino-americana - Tribuna do Agreste",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLXNuM1RPUGJNZ2FSd1ktUDZKZnc1SUc1dGtoOXpicjJqOTg0eTJvaEVSbFBzSWtQR1BqWnUxSmw5TEdLRE5nZHA2WllQa25wZHA0UXJ1UUFCZUVlT1cwZk1ZbS1Sa2ZCdEN4V05VM19oQmhOXzF1TWZGUkN3UGZ5MDd5VURhMVdicFgwaG5PUVo0T3ZRYUNaX1E4eGNiSTAzcnR0cWN6dmZJYjdxX3BPSHpicURpajAxMTdleE1GaE84NzZxSXI3WFFEeUVIZw?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1798647300,
         "data": "30/12/2026 16:15"
     },
     {
@@ -628,6 +763,15 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
         "timestamp": 1798629122,
         "data": "30/12/2026 11:12"
+    },
+    {
+        "titulo": "Com evento internacional para 120 mil participantes, Parque do Peão se consolida como o maior complexo para grandes eventos do Brasil - Sertanejo Hits Brasil",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONzhOVFFGWlFDbFRETkNaQ01ISXBhOHlQWmxRSlYzbldQSlB2OHlsclBnTXJWSFd0a2hxNF9uYThfRXVrRHZ3WUpWWDZYZDh0ZHlEeGVRbXRkRC1OREh2dDN5M09aSnBrWFg1STFKWmNpV3AxamtueHpvTmNfdkdXSzg3NW8zRGd1R3kwSjItZ3JLUEFfOUZ4MWI1ZElHMUJTa200QUtVZXhnZU5IZHNmM0lUS2lqWmRMdGhmMEV4VldpOG1aRWJBaDg4VWlKdVk2LVhkTnd0QUhwU1RQU0Vkc1NjdXJiWjUxVmRGM3BIOHNLMTF1WGJtTTZBR1FINERzbnRwdA?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1798628854,
+        "data": "30/12/2026 11:07"
     },
     {
         "titulo": "Vai viajar aos EUA nas férias? Veja sete cuidados na imigração americana - www.guairanews.com",
@@ -1026,6 +1170,15 @@
         "data": "29/12/2026 21:39"
     },
     {
+        "titulo": "São Silvestre: com antecipação do horário, veja esquema do metrô de SP e recomendações para a saúde - Jornal Americanense",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFdtWl9rVU1meGlDNEx6TTlIYXdJMmd6M3VkR0ZIMTVhdkkxNjJqVVBkNUFkOHhuMDBIbjBJVzZKYmNhSmdoTE5WWWhDNjVHMWFwci1pVnJFT0duODVVa2hQc0FSUkhzNkZDZUxHN3dNaG5xNUlnV3dJUWZlRG9nWVBLS1N6YzdhbUk5US10QUlyN2hNRDNFRDFZcnlXcFNTblJkdHdGU1I5TG5BUkxWS0VWVVpsZEVhNnVsTFRJMFR3LXJaSmVNZnFKbjlZUDRvaHVlWmhxOA?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1798580100,
+        "data": "29/12/2026 21:35"
+    },
+    {
         "titulo": "Cordeirópolis tem piscinas gratuitas nos fins de semana; veja onde aproveitar o verão",
         "link": "https://rapidonoar.com.br/cordeiropolis-tem-piscinas-gratuitas-nos-fins-de-semana-veja-onde-aproveitar-o-verao/",
         "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/piscina-cordeiropolis-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
@@ -1234,6 +1387,15 @@
     },
     {
         "titulo": "Sempre vai ser sobre gente - VEJA",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXZMdjU1YVlBQXRtbkZtLWhIR2t4RGlCbmV2SGxfcW1zOTh5QVA3bU0wTVJvWmhlVUZVVHRUVkFnMWdYUXpZczhiLTRZRXRtWEpxUnB5WWlhV3BJenFWbnJYNkU3N1JsQTVpb1c3MzJHTE5mMFRrcFNPbmRtXzBoWnNSRGR4VzdZ?oc=5",
+        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "portal": "portal",
+        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
+        "timestamp": 1798568118,
+        "data": "29/12/2026 18:15"
+    },
+    {
+        "titulo": "Sempre vai ser sobre gente | Histórias de Sucesso - VEJA",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXZMdjU1YVlBQXRtbkZtLWhIR2t4RGlCbmV2SGxfcW1zOTh5QVA3bU0wTVJvWmhlVUZVVHRUVkFnMWdYUXpZczhiLTRZRXRtWEpxUnB5WWlhV3BJenFWbnJYNkU3N1JsQTVpb1c3MzJHTE5mMFRrcFNPbmRtXzBoWnNSRGR4VzdZ?oc=5",
         "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
         "portal": "portal",
@@ -17836,167 +17998,5 @@
         "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
         "timestamp": 1796915160,
         "data": "10/12/2026 15:06"
-    },
-    {
-        "titulo": "Polícia Civil de Piracicaba prende dupla e apreende drogas e 50 Kg de pó para mistura",
-        "link": "https://rapidonoar.com.br/policia-civil-de-piracicaba-prende-dupla-e-apreende-drogas-e-50-kg-de-po-para-mistura/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/vitao-e-brault-presos-pela-dig-de-piracicaba-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1796914874,
-        "data": "10/12/2026 15:01"
-    },
-    {
-        "titulo": "Rafa Kalimann abandona os fios escuros e volta a ficar loira para 2027",
-        "link": "https://difusorapiracicaba.com.br/rafa-kalimann-abandona-os-fios-escuros-e-volta-a-ficar-loira-para-2027/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "difusorapiracicaba",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
-        "timestamp": 1796914800,
-        "data": "10/12/2026 15:00"
-    },
-    {
-        "titulo": "Conta de luz na fábrica: como a indústria da região pode gastar menos energia com motores elétricos",
-        "link": "https://sb24horas.com.br/conta-de-luz-na-fabrica-como-a-industria-da-regiao-pode-gastar-menos-energia-com-motores-eletricos/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1796914080,
-        "data": "10/12/2026 14:48"
-    },
-    {
-        "titulo": "Prefeitura de Piracicaba inicia cadastramento de porta em porta para pessoas atingidas pelas cheias",
-        "link": "https://rapidonoar.com.br/prefeitura-de-piracicaba-inicia-cadastramento-de-porta-em-porta-para-pessoas-atingidas-pelas-cheias/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/cadastramento-de-porta-em-porta-cheia-piracicaba-01-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1796913163,
-        "data": "10/12/2026 14:32"
-    },
-    {
-        "titulo": "Chuvas: limpeza dos bairros atingidos chega a 65%; Maracanã e Morumbi concentram maior parte dos trabalhos",
-        "link": "https://difusorapiracicaba.com.br/chuvas-limpeza-dos-bairros-atingidos-chega-a-65-maracana-e-morumbi-concentram-maior-parte-dos-trabalhos/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/pexels-mart-production-7644081-scaled.jpg",
-        "portal": "difusorapiracicaba",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
-        "timestamp": 1796913000,
-        "data": "10/12/2026 14:30"
-    },
-    {
-        "titulo": "UPA São José realiza ação educativa sobre prevenção da leptospirose - Prefeitura de Americana",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xbFU4SEVudXN5eU9WTGt3bzNkMHEySXRfU3VoUW5EeWhqZVl5cUx3bnV1N2w1eTI4bGg1S2ZHendOVmRDS1ZQbFVLeXQ1UnZDYk5KcWhldTM1Q1NpSmU3OUNQUHpIdXJVWDJiSTBMVUdtTVcxSG9qN2NR?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1796913000,
-        "data": "10/12/2026 14:30"
-    },
-    {
-        "titulo": "A desconfiança em relação à palavra da mulher está de volta?",
-        "link": "https://sb24horas.com.br/a-desconfianca-em-relacao-a-palavra-da-mulher-esta-de-volta/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1796912760,
-        "data": "10/12/2026 14:26"
-    },
-    {
-        "titulo": "Fundo Social faz campanha emergencial para arrecadar produtos de limpeza",
-        "link": "https://novomomento.com.br/fundo-social-campanha-produtos-limpeza/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1796912486,
-        "data": "10/12/2026 14:21"
-    },
-    {
-        "titulo": "Marca própria, franquia ou revenda? 56,6% dos brasileiros pretendem empreender em 2027, aponta estudo",
-        "link": "https://sb24horas.com.br/marca-propria-franquia-ou-revenda-566-dos-brasileiros-pretendem-empreender-em-2027-aponta-estudo/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "sb24horas",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/images.jpg",
-        "timestamp": 1796912040,
-        "data": "10/12/2026 14:14"
-    },
-    {
-        "titulo": "Reforma da Previdência dos servidores municipais de Campinas é aprovada na Câmara",
-        "link": "https://rapidonoar.com.br/reforma-da-previdencia-dos-servidores-municipais-de-campinas-e-aprovada-na-camara/",
-        "imagem": "https://wsrv.nl/?url=rapidonoar.com.br/wp-content/uploads/2026/12/camara-de-campinas-1024x683.jpg&w=400&h=200&fit=cover&output=jpg",
-        "portal": "rapidonoar",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo-rapido-no-ar-300.png",
-        "timestamp": 1796911523,
-        "data": "10/12/2026 14:05"
-    },
-    {
-        "titulo": "Lucas Leoncine propõe isenção de impostos municipais para moradores e comerciantes afetados em situações de calamidade pública  .",
-        "link": "https://hjnews.com.br/lucas-leoncine-propoe-isencao-de-impostos-municipais-para-moradores-e-comerciantes-afetados-em-situacoes-de-calamidade-publica/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1796911233,
-        "data": "10/12/2026 14:00"
-    },
-    {
-        "titulo": "Após visitar áreas atingidas por enchentes vereador faz alerta de Leptospirose",
-        "link": "https://difusorapiracicaba.com.br/apos-visitar-areas-atingidas-por-enchentes-vereador-faz-alerta-de-leptospirose/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "difusorapiracicaba",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
-        "timestamp": 1796911200,
-        "data": "10/12/2026 14:00"
-    },
-    {
-        "titulo": "Saúde orienta população sobre cuidados para evitar doenças em situações de enchentes",
-        "link": "https://difusorapiracicaba.com.br/saude-orienta-populacao-sobre-cuidados-para-evitar-doencas-em-situacoes-de-enchentes/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "difusorapiracicaba",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/logo_font_white.svg",
-        "timestamp": 1796909400,
-        "data": "10/12/2026 13:30"
-    },
-    {
-        "titulo": "Trecho da Av. Bandeirantes terá sentido alterado para obras no SESI - Portal VV8",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnp1RXgwVVBIQXN6NGNVM3d6QWx6VEFqaEhoSk53MnVwaDF2aW9wcE9wSmgtbVd6QUFrLW1OTTNnOFV3eTNmWGJlVTlod0NsbHo3a1dqQ2ZuREdaQkE5SnJKYTFnSFotSFFfX3kyM0xLZHhDakdnOG1NclkxdnQ5STBXcHdEalJhYmJwUVQwRGFPOGNzYktHanBVeEVfM0dacFFFR09waEI?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/infraestrutura-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1796908758,
-        "data": "10/12/2026 13:19"
-    },
-    {
-        "titulo": "Sangue nas fezes: um sinal que não deve ser ignorado",
-        "link": "https://novomomento.com.br/sangue-fezes-um-sinal-que-nao-deve-ser-ignorado/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "novo momento",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/0addff39-logo-1.png",
-        "timestamp": 1796908646,
-        "data": "10/12/2026 13:17"
-    },
-    {
-        "titulo": "Trecho da Av. Bandeirantes terá sentido alterado para obras no Sesi a partir de segunda-feira",
-        "link": "https://hjnews.com.br/trecho-da-av-bandeirantes-tera-sentido-alterado-para-obras-no-sesi-a-partir-de-segunda-feira/",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/infraestrutura-scaled.jpg",
-        "portal": "hjnews",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/KYiJBWc6_400x400.jpg",
-        "timestamp": 1796908243,
-        "data": "10/12/2026 13:10"
-    },
-    {
-        "titulo": "Trecho da Av. Bandeirantes terá sentido alterado para obras no Sesi a partir de segunda-feira - Prefeitura de Americana",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50OXlpeHJIWl9qaFppclNaT1lLM0RScno2MkhJZ1JhUkFDUTNyTGFXQWMydVFRSmd4RWg0Q2kwdUhpNzVZSmdlXzdOYWhVUWtZeG56LTVhLW5leGRRMENvUjRQRzFZd1NZZGtBcUFqemFRMS0xRS10Z2Vn?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/Politica-scaled.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1796906040,
-        "data": "10/12/2026 12:34"
-    },
-    {
-        "titulo": "Secretaria de Saúde de Americana suspende atendimento presencial após enchente - TODODIA",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSnJZRU9GdzdocTB0bS11T0hfZWxyNUVWdXZzU2xqODBfdlpHWDl6d1dwQzhrSzNKUmxIRnV4RnRybXl4aElXaHdXc0MxSV9sN1NQX0J6TU9nWTVZdm1Wb29YRHNJVnkySTg3SUx1cmtTbTdrVmRCcU9oalc3SWloSEVVUnpCTU5uN0NKTHVYNlQ2UnlKZnppdWFUdFlWbkdHeTJ6cHVfMnhnTVNvX05KTTVGV2tITDcyOVhrSA?oc=5",
-        "imagem": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "portal": "portal",
-        "logo_portal": "https://portaldosportais.com/wp-content/uploads/2026/05/americana.jpg",
-        "timestamp": 1796906010,
-        "data": "10/12/2026 12:33"
     }
 ]
